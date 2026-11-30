@@ -1,0 +1,162 @@
+/* ==========================================================
+   CRAFFIXWEB - PRODUCT FAQ (MINIMAL, CLEAN ACCORDION)
+========================================================== */
+
+.product-faq {
+  position: relative;
+  width: 100%;
+  padding: 44px 0 48px;
+  background: var(--surface);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Centered Minimal Header */
+.faq-minimal-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 24px;
+}
+
+.faq-minimal-title {
+  margin: 0 0 8px;
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.faq-minimal-subtitle {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #94a3b8;
+}
+
+/* Balanced-Width Accordion Container */
+.product-faq-wrapper {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Clean Question Row */
+.product-faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.product-faq-item:hover {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.product-faq-item.active {
+  background: rgba(56, 189, 248, 0.04);
+  border-bottom-color: rgba(56, 189, 248, 0.25);
+}
+
+.product-faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 14px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-q-text {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #e2e8f0;
+  transition: color 0.2s ease;
+}
+
+.product-faq-item:hover .faq-q-text {
+  color: #ffffff;
+}
+
+.product-faq-item.active .faq-q-text {
+  color: #38bdf8;
+}
+
+.faq-chevron-wrap {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: #94a3b8;
+  font-size: 0.78rem;
+  transition: transform 0.24s ease, color 0.2s ease;
+}
+
+.product-faq-item:hover .faq-chevron-wrap {
+  color: #cbd5e1;
+}
+
+.product-faq-item.active .faq-chevron-wrap {
+  transform: rotate(180deg);
+  color: #22d3ee;
+}
+
+/* Compact Readable Answer */
+.product-faq-answer-wrap {
+  overflow: hidden;
+}
+
+.product-faq-answer {
+  padding: 0 40px 16px 14px;
+}
+
+.product-faq-answer p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: #94a3b8;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 640px) {
+  .product-faq {
+    padding: 36px 0 40px;
+  }
+
+  .faq-minimal-header {
+    margin-bottom: 18px;
+  }
+
+  .product-faq-question {
+    padding: 14px 8px;
+    gap: 12px;
+  }
+
+  .faq-q-text {
+    font-size: 0.94rem;
+  }
+
+  .product-faq-answer {
+    padding: 0 12px 14px 8px;
+  }
+
+  .product-faq-answer p {
+    font-size: 0.88rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-faq-item,
+  .faq-q-text,
+  .faq-chevron-wrap {
+    transition: none;
+  }
+}

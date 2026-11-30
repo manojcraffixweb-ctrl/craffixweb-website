@@ -1,0 +1,165 @@
+/* ==========================================================
+   CRAFFIXWEB - NEWSLETTER SECTION (ZAPULSE-INSPIRED EDITORIAL)
+   ========================================================== */
+
+.newsletter-section {
+  position: relative;
+  width: 100%;
+  padding: 60px 0 80px;
+  background: var(--bg, #050b14);
+}
+
+.newsletter-editorial-card {
+  max-width: 820px;
+  margin: 0 auto;
+  background: rgba(13, 24, 41, 0.7);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  border-radius: 20px;
+  padding: 50px 36px;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.5), 0 0 24px rgba(0, 163, 255, 0.08);
+}
+
+.newsletter-content-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.newsletter-mini-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(0, 163, 255, 0.1);
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #38bdf8;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.newsletter-headline {
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: #f8fafc;
+  margin-bottom: 14px;
+  max-width: 640px;
+}
+
+.newsletter-subline {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #94a3b8;
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+/* Subscription Form */
+.newsletter-subscription-form {
+  width: 100%;
+  max-width: 520px;
+  margin-bottom: 16px;
+}
+
+.newsletter-input-group {
+  display: flex;
+  align-items: center;
+  background: rgba(8, 16, 29, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 5px 6px 5px 18px;
+  transition: all 0.25s ease;
+}
+
+.newsletter-input-group:focus-within {
+  border-color: #00f0ff;
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.2);
+}
+
+.newsletter-email-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-family: inherit;
+  padding: 8px 10px 8px 0;
+}
+
+.newsletter-email-input::placeholder {
+  color: #64748b;
+}
+
+.newsletter-submit-btn {
+  padding: 11px 24px;
+  background: linear-gradient(135deg, #00a3ff 0%, #0077ff 100%);
+  border: none;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.newsletter-submit-btn:hover {
+  background: linear-gradient(135deg, #00b4ff 0%, #0084ff 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 163, 255, 0.4);
+}
+
+.newsletter-feedback-msg {
+  margin-top: 12px;
+  font-size: 0.84rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.newsletter-feedback-msg.success {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #4ade80;
+}
+
+.newsletter-feedback-msg.error {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #f87171;
+}
+
+.newsletter-privacy-note {
+  font-size: 0.76rem;
+  color: #64748b;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .newsletter-editorial-card {
+    padding: 34px 20px;
+  }
+
+  .newsletter-input-group {
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 14px;
+  }
+
+  .newsletter-email-input {
+    width: 100%;
+    padding: 6px 8px;
+    text-align: center;
+  }
+
+  .newsletter-submit-btn {
+    width: 100%;
+  }
+}

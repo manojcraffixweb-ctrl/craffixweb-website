@@ -1,0 +1,693 @@
+/* ==========================================================
+   CRAFFIXWEB - PROCESS SECTION
+========================================================== */
+
+.process-section{
+    position:relative;
+
+    width:100%;
+
+    padding:80px 0;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #08111f 0%,
+            #050b16 100%
+        );
+}
+
+
+/* ==========================================================
+   BACKGROUND GLOW
+========================================================== */
+
+.process-section::before{
+    content:"";
+
+    position:absolute;
+
+    width:520px;
+    height:520px;
+
+    right:-220px;
+    top:-220px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.10);
+
+    filter:blur(140px);
+
+    pointer-events:none;
+}
+
+
+/* ==========================================================
+   PROCESS FLOW
+========================================================== */
+
+.process-flow{
+    position:relative;
+
+    width:100%;
+
+    margin-top:55px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:45px;
+}
+
+
+/* ==========================================================
+   PROCESS ROW
+========================================================== */
+
+.process-row{
+    position:relative;
+
+    width:100%;
+
+    display:flex;
+
+    align-items:stretch;
+}
+
+
+/* ==========================================================
+   TOP ROW
+========================================================== */
+
+.process-row-top{
+    justify-content:center;
+}
+
+
+.process-row-top > div{
+    width:300px;
+
+    max-width:100%;
+}
+
+
+/* ==========================================================
+   MIDDLE ROW
+========================================================== */
+
+.process-row-middle{
+    justify-content:space-between;
+
+    gap:40px;
+}
+
+
+.process-row-middle > div{
+    flex:1 1 0;
+
+    min-width:0;
+}
+
+
+/* ==========================================================
+   BOTTOM ROW
+========================================================== */
+
+.process-row-bottom{
+    width:100%;
+
+    max-width:680px;
+
+    margin:0 auto;
+
+    justify-content:center;
+
+    gap:60px;
+}
+
+
+.process-row-bottom > div{
+    flex:1 1 0;
+
+    min-width:0;
+}
+
+
+/* ==========================================================
+   DESKTOP CONNECTOR
+========================================================== */
+
+.process-row-middle::before{
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+    top:-45px;
+
+    width:4px;
+    height:320px;
+
+    transform:translateX(-50%);
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(59,130,246,.2),
+            rgba(96,165,250,.6),
+            rgba(59,130,246,.2)
+        );
+}
+
+
+.process-center{
+    position:relative;
+
+    z-index:2;
+}
+
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.process-card{
+    position:relative;
+
+    width:100%;
+    height:100%;
+
+    min-height:260px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:28px;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    transition:
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* ==========================================================
+   TOP ACCENT
+========================================================== */
+
+.process-card::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #3B82F6,
+            #60A5FA
+        );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:transform .35s ease;
+}
+
+
+.process-card:hover{
+    transform:translateY(-5px);
+
+    border-color:rgba(96,165,250,.45);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,.30);
+}
+
+
+.process-card:hover::before{
+    transform:scaleX(1);
+}
+
+
+/* ==========================================================
+   NUMBER
+========================================================== */
+
+.process-number{
+    position:absolute;
+
+    top:18px;
+    right:22px;
+
+    color:rgba(255,255,255,.05);
+
+    font-size:42px;
+
+    font-weight:800;
+
+    line-height:1;
+
+    user-select:none;
+
+    pointer-events:none;
+}
+
+
+/* ==========================================================
+   ICON
+========================================================== */
+
+.process-icon{
+    width:60px;
+    height:60px;
+
+    flex:0 0 60px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:20px;
+
+    border-radius:16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3B82F6,
+            #60A5FA
+        );
+
+    color:#fff;
+
+    font-size:24px;
+
+    box-shadow:
+        0 18px 35px rgba(59,130,246,.35);
+
+    transition:transform .35s ease;
+}
+
+
+.process-card:hover .process-icon{
+    transform:rotate(-8deg) scale(1.08);
+}
+
+
+/* ==========================================================
+   CARD CONTENT
+========================================================== */
+
+.process-card h3{
+    margin:0 0 12px;
+
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+    overflow-wrap:break-word;
+}
+
+
+.process-card p{
+    flex:1;
+
+    margin:0;
+
+    color:#AFC0D6;
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    overflow-wrap:break-word;
+}
+
+
+/* ==========================================================
+   SMALL DESKTOP
+========================================================== */
+
+@media (max-width:1100px){
+
+    .process-flow{
+        max-width:850px;
+
+        margin-left:auto;
+        margin-right:auto;
+
+        gap:25px;
+    }
+
+    /*
+       Convert special desktop shape into
+       normal stacked process rows.
+    */
+
+    .process-row-top,
+    .process-row-middle,
+    .process-row-bottom{
+        width:100%;
+
+        max-width:100%;
+
+        margin:0;
+
+        gap:20px;
+    }
+
+    .process-row-top > div{
+        width:100%;
+    }
+
+    .process-row-middle{
+        flex-wrap:wrap;
+    }
+
+    .process-row-middle > div{
+        flex:1 1 calc(50% - 10px);
+    }
+
+    .process-row-bottom > div{
+        flex:1 1 calc(50% - 10px);
+    }
+
+    /*
+       Desktop connector no longer works
+       with wrapped layout.
+    */
+
+    .process-row-middle::before{
+        display:none;
+    }
+
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width:768px){
+
+    .process-section{
+        padding:60px 0;
+    }
+
+    .process-flow{
+        width:100%;
+
+        max-width:620px;
+
+        margin:
+            40px
+            auto
+            0;
+
+        gap:15px;
+    }
+
+    .process-row{
+        flex-direction:column;
+
+        gap:15px;
+    }
+
+    .process-row-top > div,
+    .process-row-middle > div,
+    .process-row-bottom > div{
+        width:100%;
+
+        flex:none;
+    }
+
+    .process-card{
+        min-height:auto;
+
+        padding:24px;
+
+        border-radius:18px;
+    }
+
+    .process-icon{
+        width:55px;
+        height:55px;
+
+        flex-basis:55px;
+
+        margin-bottom:17px;
+
+        border-radius:15px;
+
+        font-size:21px;
+    }
+
+    .process-number{
+        top:17px;
+        right:20px;
+
+        font-size:38px;
+    }
+
+    .process-card h3{
+        font-size:19px;
+    }
+
+    .process-card p{
+        font-size:14px;
+
+        line-height:1.65;
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width:600px){
+
+    .process-section{
+        padding:50px 0;
+    }
+
+    .process-section::before{
+        width:300px;
+        height:300px;
+
+        right:-160px;
+        top:-130px;
+
+        filter:blur(100px);
+    }
+
+    .process-flow{
+        width:100%;
+
+        margin-top:32px;
+
+        gap:12px;
+    }
+
+    .process-row{
+        gap:12px;
+    }
+
+    .process-card{
+        width:100%;
+
+        min-height:0;
+
+        padding:20px;
+
+        border-radius:16px;
+    }
+
+    .process-icon{
+        width:50px;
+        height:50px;
+
+        flex:0 0 50px;
+
+        margin-bottom:15px;
+
+        border-radius:14px;
+
+        font-size:19px;
+    }
+
+    .process-number{
+        top:16px;
+        right:18px;
+
+        font-size:34px;
+    }
+
+    .process-card h3{
+        margin-bottom:9px;
+
+        font-size:18px;
+
+        line-height:1.3;
+    }
+
+    .process-card p{
+        font-size:13px;
+
+        line-height:1.6;
+    }
+
+    /* Touch screen */
+
+    .process-card:hover{
+        transform:none;
+    }
+
+    .process-card:hover .process-icon{
+        transform:none;
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   360px - 430px
+========================================================== */
+
+@media (max-width:430px){
+
+    .process-section{
+        padding:44px 0;
+    }
+
+    .process-flow{
+        margin-top:28px;
+
+        gap:11px;
+    }
+
+    .process-row{
+        gap:11px;
+    }
+
+    .process-card{
+        padding:18px;
+
+        border-radius:15px;
+    }
+
+    .process-icon{
+        width:47px;
+        height:47px;
+
+        flex-basis:47px;
+
+        margin-bottom:14px;
+
+        border-radius:13px;
+
+        font-size:18px;
+    }
+
+    .process-number{
+        top:15px;
+        right:16px;
+
+        font-size:31px;
+    }
+
+    .process-card h3{
+        font-size:17px;
+    }
+
+    .process-card p{
+        font-size:12.5px;
+
+        line-height:1.55;
+    }
+
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+   320px - 360px
+========================================================== */
+
+@media (max-width:360px){
+
+    .process-section{
+        padding:40px 0;
+    }
+
+    .process-card{
+        padding:16px;
+    }
+
+    .process-icon{
+        width:44px;
+        height:44px;
+
+        flex-basis:44px;
+
+        margin-bottom:12px;
+
+        border-radius:12px;
+
+        font-size:16px;
+    }
+
+    .process-number{
+        top:14px;
+        right:14px;
+
+        font-size:28px;
+    }
+
+    .process-card h3{
+        margin-bottom:7px;
+
+        font-size:16px;
+    }
+
+    .process-card p{
+        font-size:12px;
+
+        line-height:1.55;
+    }
+
+}

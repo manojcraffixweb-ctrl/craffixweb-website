@@ -1,0 +1,495 @@
+/* ==========================================================
+   CRAFFIXWEB - ABOUT HERO
+========================================================== */
+
+.about-hero {
+    position: relative;
+    width: 100%;
+    padding: 124px 0 76px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 82% 24%,
+            rgba(37, 99, 235, 0.24),
+            transparent 44%
+        ),
+        radial-gradient(
+            circle at 12% 20%,
+            rgba(29, 78, 216, 0.16),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(37, 99, 235, 0.14),
+            transparent 50%
+        ),
+        #050914;
+}
+
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.about-hero-container {
+    position: relative;
+    z-index: 2;
+    width: min(1240px, 92%);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-hero-main {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+
+/* ==========================================================
+   LEFT
+========================================================== */
+
+.about-hero-left {
+    flex: 1 1 52%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* ==========================================================
+   TAG
+========================================================== */
+
+.hero-tag-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+    max-width: 100%;
+}
+
+.hero-tag {
+    width: max-content;
+    max-width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 18px;
+    border-radius: 999px;
+    background: rgba(30, 58, 138, 0.35);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    box-shadow: 0 0 18px rgba(59, 130, 246, 0.15);
+    color: #93C5FD;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.hero-tag-line {
+    width: 38px;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #3B82F6, #60A5FA);
+    opacity: 0.85;
+}
+
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.about-hero-left h1 {
+    max-width: 620px;
+    margin: 0 0 22px;
+    color: #FFFFFF;
+    font-size: clamp(2.65rem, 4.4vw, 3.85rem);
+    line-height: 1.09;
+    font-weight: 800;
+    letter-spacing: -1.4px;
+    overflow-wrap: break-word;
+}
+
+.about-hero-left h1 > span:not(.growth-word) {
+    background: linear-gradient(90deg, #38BDF8, #3B82F6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.growth-word {
+    position: relative;
+    display: inline-block;
+    color: #FFFFFF;
+}
+
+.growth-swoosh {
+    position: absolute;
+    left: 2px;
+    bottom: -8px;
+    width: 100%;
+    height: 12px;
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   DESCRIPTION
+========================================================== */
+
+.about-hero-left > p {
+    max-width: 550px;
+    margin: 0;
+    color: #B6C4D6;
+    font-size: 16.5px;
+    line-height: 1.72;
+    overflow-wrap: break-word;
+}
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.hero-buttons {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.primary-btn,
+.secondary-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 26px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.btn-icon {
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.primary-btn {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #2563EB, #0EA5E9);
+    box-shadow: 0 10px 26px rgba(37, 99, 235, 0.35);
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(56, 189, 248, 0.42);
+}
+
+.secondary-btn {
+    color: #F1F5F9;
+    background: rgba(15, 23, 42, 0.68);
+    border: 1px solid rgba(96, 165, 250, 0.28);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.secondary-btn:hover {
+    transform: translateY(-3px);
+    background: rgba(30, 58, 138, 0.35);
+    border-color: rgba(96, 165, 250, 0.55);
+}
+
+
+/* ==========================================================
+   RIGHT
+========================================================== */
+
+.about-hero-right {
+    flex: 0 0 46%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ==========================================================
+   STATS WRAPPER
+========================================================== */
+
+.about-hero-stats-wrap {
+    width: 100%;
+}
+
+
+/* ==========================================================
+   BACKGROUND GRID & EFFECTS
+========================================================== */
+
+.hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+        );
+    background-size: 48px 48px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+    mask-image: linear-gradient(to bottom, #000 55%, transparent);
+    pointer-events: none;
+}
+
+.hero-blur {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.hero-blur-1 {
+    width: 380px;
+    height: 380px;
+    right: -80px;
+    top: -60px;
+    background: #2563EB;
+}
+
+.hero-blur-2 {
+    width: 320px;
+    height: 320px;
+    left: -100px;
+    bottom: -100px;
+    background: #1E40AF;
+}
+
+.hero-wave {
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    bottom: -110px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(37, 99, 235, 0.22) 0%,
+        rgba(14, 165, 233, 0.08) 45%,
+        transparent 72%
+    );
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   SMALL LAPTOP
+========================================================== */
+
+@media (max-width: 1200px) {
+    .about-hero {
+        padding: 116px 0 68px;
+    }
+
+    .about-hero-main {
+        gap: 32px;
+    }
+
+    .about-hero-left {
+        flex: 1 1 50%;
+    }
+
+    .about-hero-right {
+        flex: 0 0 48%;
+    }
+
+    .about-hero-left h1 {
+        font-size: clamp(2.35rem, 4vw, 3.25rem);
+    }
+
+    .about-hero-left > p {
+        font-size: 15.5px;
+    }
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 960px) {
+    .about-hero {
+        padding: 108px 0 64px;
+    }
+
+    .about-hero-main {
+        flex-direction: column;
+        align-items: center;
+        gap: 44px;
+    }
+
+    .about-hero-left,
+    .about-hero-right {
+        flex: none;
+        width: 100%;
+    }
+
+    .about-hero-left {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-tag-row {
+        justify-content: center;
+    }
+
+    .about-hero-left h1 {
+        max-width: 680px;
+        font-size: clamp(2.25rem, 5.5vw, 3rem);
+    }
+
+    .about-hero-left > p {
+        max-width: 620px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 116px 0 54px;
+    }
+
+    .about-hero-container {
+        width: 92%;
+    }
+
+    .about-hero-main {
+        gap: 36px;
+    }
+
+    .hero-tag {
+        padding: 7px 14px;
+        font-size: 10.5px;
+        letter-spacing: 1.1px;
+    }
+
+    .hero-tag-line {
+        width: 26px;
+    }
+
+    .about-hero-left h1 {
+        margin-bottom: 18px;
+        font-size: clamp(2rem, 7.6vw, 2.55rem);
+        line-height: 1.13;
+        letter-spacing: -0.9px;
+    }
+
+    .growth-swoosh {
+        bottom: -6px;
+        height: 10px;
+    }
+
+    .about-hero-left > p {
+        font-size: 14.5px;
+        line-height: 1.65;
+    }
+
+    .hero-buttons {
+        margin-top: 24px;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        min-height: 46px;
+        padding: 0 22px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    .hero-grid {
+        background-size: 36px 36px;
+    }
+
+    .hero-blur-1 {
+        width: 240px;
+        height: 240px;
+        right: -110px;
+        top: -70px;
+        filter: blur(100px);
+    }
+
+    .hero-blur-2 {
+        width: 210px;
+        height: 210px;
+        left: -100px;
+        bottom: -70px;
+        filter: blur(100px);
+    }
+
+    .primary-btn:hover,
+    .secondary-btn:hover {
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 480px) {
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .primary-btn,
+    .secondary-btn {
+        transition: none;
+    }
+}

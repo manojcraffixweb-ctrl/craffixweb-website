@@ -1,0 +1,63 @@
+/* ==========================================
+   CRAFFIXWEB GLOBAL LAYOUT
+========================================== */
+
+:root{
+
+    /* Main Website Width */
+
+    --layout-width:1200px;
+
+    /* Standard Horizontal Padding */
+
+    --layout-padding:24px;
+
+    /* Section Top Bottom */
+
+    --section-space:64px;
+
+    /* Large Sections */
+
+    --section-space-lg:78px;
+
+    /* Grid Gap */
+
+    --grid-gap:32px;
+
+}
+
+/* ==========================================
+   GLOBAL CONTAINER
+========================================== */
+
+.cw-container{
+
+    width:100%;
+
+    max-width:var(--layout-width);
+
+    margin:auto;
+
+    padding-inline:var(--layout-padding);
+
+}
+
+/* ==========================================
+   GLOBAL SECTION
+========================================== */
+
+.cw-section{
+
+    padding:var(--section-space) 0;
+
+}
+
+/* ==========================================
+   LARGE SECTION
+========================================== */
+
+.cw-section-lg{
+
+    padding:var(--section-space-lg) 0;
+
+}

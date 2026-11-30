@@ -1,0 +1,51 @@
+.section-header{
+
+    max-width:720px;
+
+    margin-bottom:40px;
+
+}
+
+.section-header.center{
+
+    margin:auto;
+
+    text-align:center;
+
+    margin-bottom:42px;
+
+}
+
+.section-header span{
+
+    color:var(--primary);
+
+    font-size:13px;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+}
+
+.section-header h2{
+
+    font-size:clamp(1.9rem,3.6vw,2.75rem);
+
+    color:var(--text);
+
+    margin:12px 0;
+
+    line-height:1.2;
+
+}
+
+.section-header p{
+
+    color:var(--text-light);
+
+    line-height:1.65;
+
+    font-size:16px;
+
+}

@@ -1,0 +1,338 @@
+/* ==========================================================
+   CRAFFIXWEB PREMIUM BACKGROUND
+========================================================== */
+
+.background-effects{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:-1;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(59,130,246,.18),
+    transparent 35%),
+
+    radial-gradient(circle at bottom right,
+    rgba(133,209,219,.14),
+    transparent 35%),
+
+    linear-gradient(
+    180deg,
+    #050816,
+    #081222,
+    #050816);
+}
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.tech-grid{
+
+position:absolute;
+inset:0;
+
+background-image:
+
+linear-gradient(
+rgba(255,255,255,.03) 1px,
+transparent 1px),
+
+linear-gradient(
+90deg,
+rgba(255,255,255,.03) 1px,
+transparent 1px);
+
+background-size:60px 60px;
+
+opacity:.35;
+
+}
+
+/* ==========================================================
+   GLOW ORBS
+========================================================== */
+
+.orb{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(70px);
+
+animation:float 28s ease-in-out infinite;
+
+}
+
+.orb1{
+
+width:420px;
+height:420px;
+
+left:-120px;
+top:-120px;
+
+background:#3B82F6;
+
+opacity:.20;
+
+}
+
+.orb2{
+
+width:350px;
+height:350px;
+
+right:-100px;
+top:120px;
+
+background:#85D1DB;
+
+opacity:.18;
+
+animation-duration:34s;
+
+}
+
+.orb3{
+
+width:280px;
+height:280px;
+
+left:40%;
+
+bottom:-120px;
+
+background:#60A5FA;
+
+opacity:.18;
+
+animation-duration:26s;
+
+}
+
+.orb4{
+
+width:220px;
+height:220px;
+
+right:25%;
+
+bottom:15%;
+
+background:#2563EB;
+
+opacity:.12;
+
+animation-duration:24s;
+
+}
+
+.orb5{
+
+width:180px;
+height:180px;
+
+left:18%;
+top:45%;
+
+background:#85D1DB;
+
+opacity:.10;
+
+animation-duration:32s;
+
+}
+
+/* ==========================================================
+   PARTICLES
+========================================================== */
+
+.particle{
+
+position:absolute;
+
+width:4px;
+height:4px;
+
+border-radius:50%;
+
+background:#85D1DB;
+
+box-shadow:
+0 0 12px #85D1DB;
+
+animation:particle 16s linear infinite;
+
+opacity:.8;
+
+}
+
+.particle1{
+
+left:10%;
+top:25%;
+
+animation-delay:0s;
+
+}
+
+.particle2{
+
+left:32%;
+top:60%;
+
+animation-delay:2s;
+
+}
+
+.particle3{
+
+right:18%;
+top:30%;
+
+animation-delay:4s;
+
+}
+
+.particle4{
+
+right:8%;
+bottom:18%;
+
+animation-delay:6s;
+
+}
+
+.particle5{
+
+left:60%;
+bottom:8%;
+
+animation-delay:8s;
+
+}
+
+.particle6{
+
+left:78%;
+top:12%;
+
+animation-delay:10s;
+
+}
+
+/* ==========================================================
+   GLASS
+========================================================== */
+
+.glass{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================================
+   GLOW
+========================================================== */
+
+.glow{
+
+transition:.35s ease;
+
+}
+
+.glow:hover{
+
+box-shadow:
+
+0 0 35px rgba(59,130,246,.30);
+
+}
+
+/* ==========================================================
+   KEYFRAMES
+========================================================== */
+
+@keyframes float{
+
+0%{
+
+transform:
+translate(0px,0px)
+scale(1);
+
+}
+
+25%{
+
+transform:
+translate(40px,-30px)
+scale(1.05);
+
+}
+
+50%{
+
+transform:
+translate(-30px,40px)
+scale(.95);
+
+}
+
+75%{
+
+transform:
+translate(30px,20px)
+scale(1.03);
+
+}
+
+100%{
+
+transform:
+translate(0px,0px)
+scale(1);
+
+}
+
+}
+
+@keyframes particle{
+
+0%{
+
+transform:
+translateY(0px);
+
+opacity:.2;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-120px);
+
+opacity:.2;
+
+}
+
+}

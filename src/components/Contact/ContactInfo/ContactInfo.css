@@ -1,0 +1,673 @@
+/* ==========================================================
+   CRAFFIXWEB - CONTACT INFO (PREMIUM FUTURISTIC REDESIGN)
+========================================================== */
+
+.contact-info {
+  position: relative;
+  width: 100%;
+  padding: 48px 0 52px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 75% 65% at 76% 42%, rgba(23, 37, 84, 0.7), transparent 70%),
+    radial-gradient(ellipse 60% 60% at 15% 25%, rgba(15, 23, 42, 0.9), transparent 75%),
+    linear-gradient(150deg, #030714 0%, #071029 52%, #040919 100%);
+}
+
+/* ==========================================================
+   BACKGROUND GLOWS & NEON WAVES
+========================================================== */
+
+.ci-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.ci-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(105px);
+  opacity: 0.4;
+}
+
+.ci-glow--left {
+  width: 480px;
+  height: 480px;
+  top: -160px;
+  left: -150px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.26), rgba(59, 130, 246, 0.1) 55%, transparent 72%);
+}
+
+.ci-glow--right {
+  width: 540px;
+  height: 540px;
+  top: -100px;
+  right: -150px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.22), rgba(59, 130, 246, 0.12) 55%, transparent 75%);
+}
+
+.ci-glow--bottom {
+  width: 720px;
+  height: 340px;
+  bottom: -190px;
+  left: 22%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.16), rgba(139, 92, 246, 0.15) 55%, transparent 75%);
+}
+
+/* ==========================================================
+   MAIN WRAPPER
+========================================================== */
+
+.contact-info .container {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-info .contact-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* ==========================================================
+   LEFT SECTION
+========================================================== */
+
+.contact-info .contact-left {
+  flex: 1 1 50%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ci-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.ci-tag > span:first-child {
+  color: #38bdf8;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.ci-tag-line {
+  display: inline-block;
+  width: 42px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #22d3ee, rgba(34, 211, 238, 0.12));
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.45);
+}
+
+.ci-heading {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1px;
+  overflow-wrap: break-word;
+}
+
+.ci-heading-highlight {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(95deg, #22d3ee 0%, #3b82f6 52%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 6px;
+}
+
+.ci-swoosh {
+  position: absolute;
+  left: 2%;
+  bottom: -4px;
+  width: 98%;
+  height: 12px;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.55));
+}
+
+.ci-description {
+  max-width: 520px;
+  margin: 0 0 26px;
+  color: #cbd5e1;
+  font-size: 15.5px;
+  line-height: 1.72;
+  overflow-wrap: break-word;
+}
+
+/* ==========================================================
+   COMPACT BENEFIT CHIPS
+========================================================== */
+
+.contact-info .contact-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.ci-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(11, 22, 52, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  box-shadow:
+    0 6px 20px rgba(2, 6, 23, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ci-chip--violet {
+  border-color: rgba(168, 85, 247, 0.38);
+}
+
+.ci-chip:hover {
+  transform: translateY(-2px);
+  border-color: rgba(34, 211, 238, 0.65);
+  box-shadow: 0 10px 24px rgba(34, 211, 238, 0.16);
+}
+
+.ci-chip--violet:hover {
+  border-color: rgba(168, 85, 247, 0.7);
+  box-shadow: 0 10px 24px rgba(168, 85, 247, 0.18);
+}
+
+.ci-chip-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #38bdf8;
+}
+
+.ci-chip--violet .ci-chip-icon {
+  color: #a855f7;
+}
+
+.ci-chip-label {
+  color: #f1f5f9;
+  font-size: 13.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ==========================================================
+   SOFTLY BLENDED SOFTWARE WORKSPACE VISUAL (BOTTOM-LEFT)
+========================================================== */
+
+.ci-workspace {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  margin-top: 28px;
+  padding-top: 8px;
+  opacity: 0.85;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 62%,
+    rgba(0, 0, 0, 0.55) 90%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 62%,
+    rgba(0, 0, 0, 0.55) 90%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+.ci-workspace-laptop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ci-laptop-screen {
+  width: 158px;
+  height: 98px;
+  border-radius: 9px 9px 3px 3px;
+  padding: 7px 9px;
+  background: linear-gradient(155deg, #091638 0%, #050c20 100%);
+  border: 2px solid rgba(71, 85, 105, 0.65);
+  box-shadow:
+    0 0 26px rgba(34, 211, 238, 0.22),
+    0 0 16px rgba(99, 102, 241, 0.18),
+    inset 0 0 14px rgba(34, 211, 238, 0.08);
+  transform: perspective(550px) rotateY(8deg) rotateX(4deg);
+  display: flex;
+  flex-direction: column;
+}
+
+.ci-laptop-dots {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.ci-laptop-dots span {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: rgba(148, 163, 184, 0.45);
+}
+
+.ci-laptop-code {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.ci-code-symbol {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 19px;
+  font-weight: 700;
+  color: #38bdf8;
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.75);
+}
+
+.ci-code-bars {
+  width: 78%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ci-code-bars span {
+  display: block;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.55), rgba(168, 85, 247, 0.35));
+}
+
+.ci-laptop-base {
+  width: 180px;
+  height: 9px;
+  margin-top: -1px;
+  border-radius: 2px 2px 9px 9px;
+  background: linear-gradient(90deg, #334155 0%, #64748b 50%, #475569 100%);
+  box-shadow:
+    0 5px 16px rgba(2, 6, 23, 0.7),
+    0 0 14px rgba(56, 189, 248, 0.16);
+}
+
+.ci-workspace-plant {
+  width: 64px;
+  height: 74px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(34, 211, 238, 0.14));
+}
+
+.ci-workspace-plant svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ci-workspace-mug {
+  position: relative;
+  width: 46px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.ci-mug-body {
+  position: relative;
+  width: 40px;
+  height: 44px;
+  border-radius: 5px 5px 10px 10px;
+  background: linear-gradient(120deg, #1e293b 0%, #0f172a 65%, #1e1b4b 100%);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.ci-mug-rim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.35), rgba(148, 163, 184, 0.15));
+}
+
+.ci-mug-handle {
+  position: absolute;
+  right: 0;
+  top: 10px;
+  width: 11px;
+  height: 20px;
+  border-radius: 0 8px 8px 0;
+  border: 2.5px solid rgba(51, 65, 85, 0.9);
+  border-left: none;
+}
+
+.ci-mug-logo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  opacity: 0.88;
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.45));
+}
+
+/* ==========================================================
+   RIGHT SECTION: GLASSMORPHISM CONTACT PANEL
+========================================================== */
+
+.contact-right-wrap {
+  position: relative;
+  flex: 1 1 46%;
+  max-width: 520px;
+  min-width: 0;
+  padding-top: 22px;
+}
+
+/* Floating Contact Details Heading */
+.ci-floating-heading {
+  position: absolute;
+  top: 0;
+  left: 28px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: linear-gradient(95deg, rgba(16, 29, 68, 0.96), rgba(28, 25, 72, 0.96));
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  box-shadow:
+    0 8px 24px rgba(2, 6, 23, 0.65),
+    0 0 18px rgba(56, 189, 248, 0.2);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.ci-floating-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #22d3ee, #8b5cf6);
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.contact-info .contact-right {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 28px 28px 22px;
+  background: linear-gradient(
+    145deg,
+    rgba(13, 25, 58, 0.72) 0%,
+    rgba(10, 17, 42, 0.62) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow:
+    0 24px 60px rgba(2, 6, 23, 0.58),
+    0 0 36px rgba(34, 211, 238, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.contact-info .contact-right::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 25px;
+  padding: 1.2px;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.72) 0%,
+    rgba(59, 130, 246, 0.22) 48%,
+    rgba(168, 85, 247, 0.72) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Digital Globe Watermark */
+.ci-globe-watermark {
+  position: absolute;
+  top: 12px;
+  right: -12px;
+  width: 175px;
+  height: 175px;
+  opacity: 0.75;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ci-globe-watermark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Subtle Brand Watermark */
+.ci-brand-watermark {
+  position: absolute;
+  right: 22px;
+  bottom: 18px;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  opacity: 0.25;
+  filter: grayscale(20%) drop-shadow(0 0 8px rgba(168, 85, 247, 0.35));
+  pointer-events: none;
+}
+
+/* ==========================================================
+   CONTACT ROWS & GRADIENT ICON TILES
+========================================================== */
+
+.ci-rows {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info .contact-row {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.contact-info .contact-row:last-child {
+  border-bottom: none;
+}
+
+.contact-info .contact-row:hover {
+  transform: translateX(4px);
+}
+
+.contact-info .contact-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #22d3ee 0%, #2563eb 55%, #4f46e5 100%);
+  color: #ffffff;
+  font-size: 18px;
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.ci-row-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.ci-row-body h3 {
+  margin: 0 0 4px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+}
+
+.ci-row-body p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+.ci-row-body a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.ci-row-body a:hover {
+  color: #38bdf8;
+}
+
+/* ==========================================================
+   RESPONSIVE: SMALL DESKTOP (<= 1100PX)
+========================================================== */
+
+@media (max-width: 1100px) {
+  .contact-info .contact-wrapper {
+    gap: 36px;
+  }
+
+  .contact-right-wrap {
+    max-width: 460px;
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE: TABLET (<= 920PX)
+========================================================== */
+
+@media (max-width: 920px) {
+  .contact-info {
+    padding: 60px 0 68px;
+  }
+
+  .contact-info .contact-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .contact-info .contact-left {
+    flex: none;
+    width: 100%;
+  }
+
+  .ci-workspace {
+    display: none;
+  }
+
+  .contact-right-wrap {
+    flex: none;
+    width: 100%;
+    max-width: 580px;
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE: MOBILE (<= 600PX)
+========================================================== */
+
+@media (max-width: 600px) {
+  .contact-info {
+    padding: 52px 0 58px;
+  }
+
+  .ci-heading {
+    font-size: clamp(1.8rem, 7.5vw, 2.3rem);
+    letter-spacing: -0.6px;
+  }
+
+  .ci-description {
+    font-size: 14.5px;
+  }
+
+  .contact-info .contact-highlights {
+    gap: 10px;
+  }
+
+  .ci-chip {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .ci-floating-heading {
+    left: 20px;
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .contact-info .contact-right {
+    padding: 26px 18px 18px;
+    border-radius: 20px;
+  }
+
+  .contact-info .contact-row {
+    gap: 14px;
+    padding: 14px 4px;
+  }
+
+  .contact-info .contact-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 16px;
+  }
+
+  .ci-globe-watermark {
+    width: 135px;
+    height: 135px;
+    opacity: 0.55;
+  }
+}

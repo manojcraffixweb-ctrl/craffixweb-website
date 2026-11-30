@@ -1,0 +1,630 @@
+/* ==========================================================
+   CRAFFIXWEB - WHY BUSINESSES CHOOSE US
+========================================================== */
+
+.business-section {
+    position: relative;
+    width: 100%;
+    padding: 76px 0 82px;
+    overflow: hidden;
+    background: #050914;
+}
+
+
+/* ==========================================================
+   BACKGROUND WAVES & GLOWS
+========================================================== */
+
+.wcu-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.wcu-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(130px);
+}
+
+.wcu-glow-tl {
+    width: 360px;
+    height: 360px;
+    left: -120px;
+    top: -40px;
+    background: rgba(56, 189, 248, 0.14);
+}
+
+.wcu-glow-tr {
+    width: 360px;
+    height: 360px;
+    right: -120px;
+    top: -20px;
+    background: rgba(168, 85, 247, 0.14);
+}
+
+.wcu-glow-bottom {
+    width: 440px;
+    height: 220px;
+    left: 50%;
+    bottom: -80px;
+    transform: translateX(-50%);
+    background: rgba(59, 130, 246, 0.14);
+}
+
+.wcu-wave {
+    position: absolute;
+    pointer-events: none;
+}
+
+.wcu-wave-tl {
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 175px;
+    animation: wcuWaveDrift 12s ease-in-out infinite alternate;
+}
+
+.wcu-wave-tr {
+    top: 0;
+    right: 0;
+    width: 400px;
+    height: 175px;
+    animation: wcuWaveDrift 14s ease-in-out infinite alternate-reverse;
+}
+
+.wcu-wave-bottom {
+    left: -2%;
+    right: -2%;
+    bottom: 0;
+    width: 104%;
+    height: 115px;
+    animation: wcuWaveDrift 16s ease-in-out infinite alternate;
+}
+
+@keyframes wcuWaveDrift {
+    0% {
+        transform: translateX(-1%);
+    }
+    100% {
+        transform: translateX(1%);
+    }
+}
+
+
+/* ==========================================================
+   CONTAINER & HEADER
+========================================================== */
+
+.wcu-container {
+    position: relative;
+    z-index: 2;
+    width: min(1280px, 92%);
+    margin: 0 auto;
+}
+
+.wcu-header {
+    max-width: 760px;
+    margin: 0 auto 44px;
+    text-align: center;
+}
+
+.wcu-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.wcu-eyebrow-line {
+    width: 48px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #38BDF8, transparent);
+}
+
+.wcu-eyebrow-pill {
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #7DD3FC;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.wcu-header h2 {
+    margin: 14px 0 12px;
+    color: #FFFFFF;
+    font-size: clamp(2rem, 3.6vw, 2.95rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.wcu-brand-gradient {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(90deg, #38BDF8, #6366F1, #A855F7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.wcu-brand-gradient::after {
+    content: "";
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    bottom: -4px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #38BDF8, #A855F7);
+    opacity: 0.75;
+}
+
+.wcu-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+
+/* ==========================================================
+   MAIN TWO-COLUMN LAYOUT
+========================================================== */
+
+.wcu-main {
+    display: grid;
+    grid-template-columns: 390px minmax(0, 1fr);
+    align-items: center;
+    gap: 36px;
+}
+
+
+/* ==========================================================
+   LEFT: 3D CW EMBLEM & ORBITAL BADGES
+========================================================== */
+
+.wcu-left-emblem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wcu-emblem-stage {
+    position: relative;
+    width: 380px;
+    height: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.wcu-orbit-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.wcu-orbit-badge {
+    position: absolute;
+    z-index: 5;
+    width: 76px;
+    padding: 8px 6px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid color-mix(in srgb, var(--b-accent) 48%, rgba(255, 255, 255, 0.12));
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4), 0 0 16px color-mix(in srgb, var(--b-accent) 22%, transparent);
+    animation: wcuBadgeFloat 4.2s ease-in-out infinite;
+}
+
+.wcu-badge--tl { top: 26px; left: 28px; }
+.wcu-badge--tr { top: 44px; right: 18px; }
+.wcu-badge--bl { bottom: 64px; left: 16px; }
+.wcu-badge--br { bottom: 52px; right: 20px; }
+
+@keyframes wcuBadgeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.wcu-orbit-badge-icon {
+    color: var(--b-accent);
+    font-size: 18px;
+    display: inline-flex;
+}
+
+.wcu-orbit-badge-label {
+    color: #F8FAFC;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.wcu-cube-float {
+    position: relative;
+    z-index: 4;
+    margin-bottom: 18px;
+    animation: wcuCubeFloat 4.8s ease-in-out infinite;
+}
+
+@keyframes wcuCubeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.wcu-iso-cube {
+    position: relative;
+    width: 112px;
+    height: 112px;
+    transform: rotateX(55deg) rotateZ(-45deg);
+    transform-style: preserve-3d;
+}
+
+.wcu-iso-top {
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.55), rgba(37, 99, 235, 0.72), rgba(168, 85, 247, 0.55));
+    border: 2px solid rgba(125, 211, 252, 0.85);
+    box-shadow: 0 0 32px rgba(56, 189, 248, 0.45), inset 0 0 18px rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateZ(34px);
+}
+
+.wcu-iso-cw {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotateZ(45deg) scale(1.1);
+}
+
+.wcu-iso-cw strong {
+    font-size: 40px;
+    font-weight: 900;
+    color: #FFFFFF;
+    margin-right: -4px;
+}
+
+.wcu-iso-cw span {
+    font-size: 32px;
+    font-weight: 900;
+    margin-top: 8px;
+    color: #7DD3FC;
+}
+
+.wcu-iso-left {
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(56, 189, 248, 0.42), rgba(15, 23, 42, 0.9));
+    border: 1px solid rgba(56, 189, 248, 0.55);
+    transform: rotateY(-90deg) translateZ(34px);
+    transform-origin: left center;
+}
+
+.wcu-iso-right {
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(168, 85, 247, 0.42), rgba(15, 23, 42, 0.9));
+    border: 1px solid rgba(168, 85, 247, 0.55);
+    transform: rotateX(-90deg) translateZ(34px);
+    transform-origin: bottom center;
+}
+
+.wcu-platform {
+    position: relative;
+    width: 196px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.wcu-platform-tier {
+    position: absolute;
+    border-radius: 18px;
+    transform: rotateX(62deg) rotateZ(-45deg);
+}
+
+.wcu-platform-tier-1 {
+    width: 132px;
+    height: 132px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 2px solid rgba(168, 85, 247, 0.55);
+    box-shadow: 0 0 28px rgba(168, 85, 247, 0.35);
+}
+
+.wcu-platform-tier-2 {
+    width: 98px;
+    height: 98px;
+    margin-top: -10px;
+    background: rgba(30, 58, 138, 0.55);
+    border: 2px solid rgba(56, 189, 248, 0.65);
+    box-shadow: 0 0 22px rgba(56, 189, 248, 0.4);
+}
+
+
+/* ==========================================================
+   RIGHT: FIVE FEATURE CARDS (2-COL GRID)
+========================================================== */
+
+.wcu-right-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.wcu-feature-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    border-radius: 18px;
+    background: linear-gradient(
+        145deg,
+        rgba(17, 26, 52, 0.88),
+        rgba(9, 15, 32, 0.94)
+    );
+    border: 1px solid color-mix(in srgb, var(--f-accent) 42%, rgba(255, 255, 255, 0.1));
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.32),
+        0 0 18px var(--f-soft),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.wcu-feature-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--f-accent);
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.42),
+        0 0 26px var(--f-soft);
+}
+
+.wcu-feature-icon {
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--f-soft), rgba(15, 23, 42, 0.9));
+    border: 1.5px solid color-mix(in srgb, var(--f-accent) 55%, transparent);
+    box-shadow: 0 0 16px var(--f-soft);
+    color: var(--f-accent);
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.wcu-feature-card:hover .wcu-feature-icon {
+    transform: scale(1.07);
+}
+
+.wcu-feature-content {
+    min-width: 0;
+}
+
+.wcu-feature-content h3 {
+    margin: 0 0 5px;
+    color: #FFFFFF;
+    font-size: 16.5px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.wcu-feature-content p {
+    margin: 0;
+    color: #CBD5E1;
+    font-size: 13.2px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   BOTTOM STATISTICS STRIP
+========================================================== */
+
+.wcu-stats-strip {
+    margin-top: 40px;
+    display: flex;
+    align-items: stretch;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 25, 48, 0.9),
+        rgba(10, 16, 36, 0.95)
+    );
+    border: 1.5px solid rgba(56, 189, 248, 0.35);
+    box-shadow:
+        0 16px 38px rgba(0, 0, 0, 0.38),
+        0 0 26px rgba(59, 130, 246, 0.14);
+}
+
+.wcu-stats-items {
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.wcu-strip-stat {
+    position: relative;
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.wcu-strip-value {
+    color: var(--s-accent);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 4px;
+}
+
+.wcu-strip-label {
+    color: #E2E8F0;
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.wcu-strip-divider {
+    position: absolute;
+    right: 0;
+    top: 22%;
+    bottom: 22%;
+    width: 1px;
+    background: rgba(148, 163, 184, 0.2);
+}
+
+.wcu-strip-banner {
+    flex: 0 0 270px;
+    padding: 18px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.42), rgba(139, 92, 246, 0.42));
+    border-left: 1px solid rgba(168, 85, 247, 0.35);
+}
+
+.wcu-banner-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.wcu-banner-text {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET & MOBILE
+========================================================== */
+
+@media (max-width: 1120px) {
+    .wcu-main {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .wcu-stats-strip {
+        flex-direction: column;
+    }
+
+    .wcu-strip-banner {
+        flex: none;
+        border-left: none;
+        border-top: 1px solid rgba(168, 85, 247, 0.35);
+    }
+}
+
+@media (max-width: 680px) {
+    .business-section {
+        padding: 54px 0 60px;
+    }
+
+    .wcu-header {
+        margin-bottom: 32px;
+    }
+
+    .wcu-eyebrow-line {
+        width: 24px;
+    }
+
+    .wcu-emblem-stage {
+        width: 310px;
+        height: 310px;
+    }
+
+    .wcu-orbit-badge {
+        width: 66px;
+        padding: 6px 4px;
+    }
+
+    .wcu-badge--tl { top: 14px; left: 16px; }
+    .wcu-badge--tr { top: 24px; right: 12px; }
+    .wcu-badge--bl { bottom: 42px; left: 12px; }
+    .wcu-badge--br { bottom: 36px; right: 14px; }
+
+    .wcu-right-cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .wcu-feature-card {
+        padding: 16px;
+    }
+
+    .wcu-feature-card:hover,
+    .wcu-feature-card:hover .wcu-feature-icon {
+        transform: none;
+    }
+
+    .wcu-stats-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wcu-strip-divider {
+        display: none;
+    }
+
+    .wcu-strip-stat {
+        border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .wcu-banner-text br {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wcu-wave-tl,
+    .wcu-wave-tr,
+    .wcu-wave-bottom,
+    .wcu-orbit-badge,
+    .wcu-cube-float {
+        animation: none;
+    }
+
+    .wcu-feature-card,
+    .wcu-feature-icon {
+        transition: none;
+    }
+}

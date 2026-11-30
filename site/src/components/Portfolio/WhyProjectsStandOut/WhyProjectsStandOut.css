@@ -1,0 +1,452 @@
+/* ==========================================
+   WHY PROJECTS STAND OUT
+========================================== */
+
+.projects-standout{
+    position:relative;
+    padding:68px 0;
+    background:var(--bg);
+    overflow:hidden;
+}
+
+.projects-standout::before{
+    content:"";
+    position:absolute;
+    width:520px;
+    height:520px;
+    left:-220px;
+    top:-220px;
+    border-radius:50%;
+    background:#2563EB;
+    filter:blur(180px);
+    opacity:.08;
+}
+
+.projects-standout::after{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    right:-220px;
+    bottom:-220px;
+    border-radius:50%;
+    background:#06B6D4;
+    filter:blur(180px);
+    opacity:.08;
+}
+
+/* ==========================================
+   LAYOUT
+========================================== */
+
+.standout-wrapper{
+
+    display:grid;
+
+    grid-template-columns:56% 44%;
+
+    gap:70px;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================================
+   FEATURE LIST
+========================================== */
+
+.feature-list{
+
+    margin-top:50px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+}
+
+/* ==========================================
+   FEATURE ITEM
+========================================== */
+
+.highlight-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:22px;
+
+    padding:24px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.highlight-item::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    background:linear-gradient(
+        to bottom,
+        #2563EB,
+        #06B6D4
+    );
+
+    transform:scaleY(0);
+
+    transform-origin:top;
+
+    transition:.35s;
+
+}
+
+.highlight-item:hover{
+
+    transform:translateX(10px);
+
+    border-color:#3B82F6;
+
+    box-shadow:0 18px 45px rgba(37,99,235,.18);
+
+}
+
+.highlight-item:hover::before{
+
+    transform:scaleY(1);
+
+}
+
+/* ==========================================
+   ICON
+========================================== */
+
+.highlight-icon{
+
+    width:64px;
+
+    height:64px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #06B6D4
+    );
+
+    color:#fff;
+
+    font-size:26px;
+
+    transition:.35s;
+
+}
+
+.highlight-item:hover .highlight-icon{
+
+    transform:rotate(8deg) scale(1.08);
+
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.highlight-content h3{
+
+    color:#fff;
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.highlight-content p{
+
+    color:#AEBFD6;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   RIGHT PANEL
+========================================== */
+
+.standout-right{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+.dashboard-window{
+
+    width:100%;
+
+    max-width:470px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 30px 80px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   WINDOW HEADER
+========================================== */
+
+.window-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:18px 22px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.03);
+
+}
+
+.window-header span{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+}
+
+.window-header span:nth-child(1){
+
+    background:#ff5f57;
+
+}
+
+.window-header span:nth-child(2){
+
+    background:#febc2e;
+
+}
+
+.window-header span:nth-child(3){
+
+    background:#28c840;
+
+}
+
+/* ==========================================
+   WINDOW BODY
+========================================== */
+
+.window-body{
+
+    padding:30px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+/* ==========================================
+   METRIC CARD
+========================================== */
+
+.metric-card{
+
+    padding:26px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.metric-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#3B82F6;
+
+    background:rgba(37,99,235,.10);
+
+}
+
+.metric-card h4{
+
+    color:#AEBFD6;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    margin-bottom:12px;
+
+}
+
+.metric-card strong{
+
+    font-size:34px;
+
+    color:#fff;
+
+    font-weight:700;
+
+    display:block;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1100px){
+
+.standout-wrapper{
+
+grid-template-columns:1fr;
+
+gap:60px;
+
+}
+
+.standout-right{
+
+order:-1;
+
+}
+
+.dashboard-window{
+
+max-width:600px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.projects-standout{
+
+padding:90px 0;
+
+}
+
+.feature-list{
+
+gap:18px;
+
+}
+
+.highlight-item{
+
+padding:20px;
+
+gap:18px;
+
+}
+
+.highlight-icon{
+
+width:56px;
+
+height:56px;
+
+font-size:22px;
+
+}
+
+.highlight-content h3{
+
+font-size:20px;
+
+}
+
+.window-body{
+
+grid-template-columns:1fr;
+
+padding:22px;
+
+}
+
+.metric-card{
+
+padding:22px;
+
+}
+
+.metric-card strong{
+
+font-size:28px;
+
+}
+
+}

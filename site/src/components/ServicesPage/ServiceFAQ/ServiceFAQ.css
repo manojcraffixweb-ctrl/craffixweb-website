@@ -1,0 +1,407 @@
+/* ==========================================================
+   CRAFFIXWEB - ENTERPRISE SERVICE FAQ (TWO-COLUMN MINIMAL)
+========================================================== */
+
+.service-faq {
+  position: relative;
+  width: 100%;
+  padding: 56px 0 60px;
+  background: radial-gradient(
+      circle at 12% 20%,
+      rgba(139, 92, 246, 0.06) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      circle at 88% 80%,
+      rgba(6, 182, 212, 0.06) 0%,
+      transparent 50%
+    ),
+    #070c1a;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+.faq-ambient-glow {
+  position: absolute;
+  top: -120px;
+  right: 18%;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.07);
+  filter: blur(110px);
+  pointer-events: none;
+}
+
+/* ==========================================================
+   TWO-COLUMN GRID
+========================================================== */
+
+.service-faq .faq-two-col-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  gap: 56px;
+}
+
+/* ==========================================================
+   LEFT COLUMN: INTRO, TECH MOTIF & CTA
+========================================================== */
+
+.faq-intro-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.faq-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  color: #38bdf8;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.faq-eyebrow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22d3ee;
+}
+
+.service-faq .faq-main-heading {
+  font-size: clamp(2rem, 3.1vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  margin: 0 0 16px;
+}
+
+.faq-heading-accent {
+  background: linear-gradient(135deg, #60a5fa 0%, #22d3ee 60%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.faq-supporting-desc {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #94a3b8;
+  max-width: 420px;
+  margin: 0 0 26px;
+}
+
+/* Subtle Decorative Technology Graphic */
+.faq-tech-motif {
+  width: 100%;
+  max-width: 360px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  margin-bottom: 24px;
+}
+
+.motif-accent-line {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.motif-accent-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, #22d3ee, #3b82f6, transparent);
+  animation: faqLineSweep 4.5s ease-in-out infinite;
+}
+
+@keyframes faqLineSweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(280%);
+  }
+}
+
+.motif-grid-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.motif-grid-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(148, 163, 184, 0.25);
+}
+
+.motif-grid-dots span.active {
+  background: #38bdf8;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.55);
+}
+
+.motif-caption {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  letter-spacing: 0.2px;
+}
+
+/* Small Contact CTA */
+.faq-cta-wrap {
+  margin-top: 2px;
+}
+
+.faq-contact-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #e0f2fe;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.25s ease, background-color 0.25s ease,
+    transform 0.25s ease, color 0.25s ease;
+}
+
+.faq-contact-cta:hover {
+  background: rgba(37, 99, 235, 0.2);
+  border-color: rgba(34, 211, 238, 0.6);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.faq-cta-arrow {
+  font-size: 0.78rem;
+  color: #38bdf8;
+  transition: transform 0.25s ease;
+}
+
+.faq-contact-cta:hover .faq-cta-arrow {
+  transform: translateX(4px);
+}
+
+/* ==========================================================
+   RIGHT COLUMN: COMPACT NUMBERED ACCORDION
+========================================================== */
+
+.faq-accordion-col {
+  min-width: 0;
+}
+
+.service-faq-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.service-faq-item {
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background-color 0.25s ease;
+}
+
+/* Left Accent Bar on Active Item */
+.service-faq-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #3b82f6, #22d3ee);
+  opacity: 0;
+  transform: scaleY(0.4);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.service-faq-item.active {
+  background: rgba(37, 99, 235, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.25);
+  border-radius: 10px;
+  border-bottom-color: transparent;
+}
+
+.service-faq-item.active::before {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+.service-faq-question {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 36px 1fr 24px;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s ease;
+}
+
+.service-faq-question:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.faq-num {
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+  letter-spacing: 0.5px;
+  transition: color 0.25s ease;
+}
+
+.service-faq-question:hover .faq-num,
+.service-faq-item.active .faq-num {
+  color: #38bdf8;
+}
+
+.service-faq .faq-question-text {
+  font-size: 1.03rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #e2e8f0;
+  transition: color 0.25s ease;
+}
+
+.service-faq-question:hover .faq-question-text,
+.service-faq-item.active .faq-question-text {
+  color: #ffffff;
+}
+
+.faq-chevron-wrap {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  color: #64748b;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+}
+
+.faq-chevron-wrap.rotated {
+  transform: rotate(180deg);
+  color: #38bdf8;
+}
+
+/* Answer Container */
+.service-faq-answer-wrap {
+  overflow: hidden;
+}
+
+.service-faq-answer {
+  padding: 0 20px 18px 68px;
+}
+
+.service-faq-answer p {
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 1024px) {
+  .service-faq .faq-two-col-grid {
+    gap: 44px;
+  }
+}
+
+@media (max-width: 900px) {
+  .service-faq {
+    padding: 44px 0 48px;
+  }
+
+  .service-faq .faq-two-col-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-intro-col {
+    position: static;
+  }
+
+  .faq-supporting-desc {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 640px) {
+  .service-faq {
+    padding: 56px 0 64px;
+  }
+
+  .faq-main-heading {
+    font-size: 1.75rem;
+  }
+
+  .faq-tech-motif {
+    max-width: 100%;
+  }
+
+  .service-faq-question {
+    grid-template-columns: 30px 1fr 20px;
+    gap: 10px;
+    padding: 16px 12px;
+  }
+
+  .faq-question-text {
+    font-size: 0.95rem;
+  }
+
+  .service-faq-answer {
+    padding: 0 14px 18px 52px;
+  }
+
+  .service-faq-answer p {
+    font-size: 0.9rem;
+    line-height: 1.65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motif-accent-line::after {
+    animation: none !important;
+  }
+
+  .faq-chevron-wrap,
+  .faq-contact-cta,
+  .faq-cta-arrow,
+  .service-faq-item,
+  .service-faq-item::before {
+    transition: none !important;
+  }
+}

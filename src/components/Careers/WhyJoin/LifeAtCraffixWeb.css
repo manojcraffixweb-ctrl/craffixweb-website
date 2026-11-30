@@ -1,0 +1,603 @@
+/* ==========================================================
+   CRAFFIXWEB - LIFE AT CRAFFIXWEB (3D LAPTOP + 4 CARDS)
+========================================================== */
+
+.life-section {
+    position: relative;
+    width: 100%;
+    padding: 72px 0 80px;
+    overflow: hidden;
+    background: #040915;
+}
+
+
+/* ==========================================================
+   BACKGROUND WAVES & GLOWS
+========================================================== */
+
+.life-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.life-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(130px);
+}
+
+.life-glow-left {
+    width: 360px;
+    height: 360px;
+    left: -120px;
+    top: 20px;
+    background: rgba(34, 211, 238, 0.12);
+}
+
+.life-glow-right {
+    width: 380px;
+    height: 380px;
+    right: -120px;
+    top: -40px;
+    background: rgba(59, 130, 246, 0.14);
+}
+
+.life-wave {
+    position: absolute;
+    pointer-events: none;
+}
+
+.life-wave-tr {
+    top: 0;
+    right: 0;
+    width: 400px;
+    height: 180px;
+}
+
+.life-wave-bottom {
+    left: -2%;
+    right: -2%;
+    bottom: 0;
+    width: 104%;
+    height: 115px;
+    animation: lifeWaveDrift 14s ease-in-out infinite alternate;
+}
+
+@keyframes lifeWaveDrift {
+    0% { transform: translateX(-1%); }
+    100% { transform: translateX(1%); }
+}
+
+
+/* ==========================================================
+   CONTAINER & TOP TWO-COLUMN LAYOUT
+========================================================== */
+
+.life-container {
+    position: relative;
+    z-index: 2;
+    width: min(1260px, 92%);
+    margin: 0 auto;
+}
+
+.life-wrapper {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+}
+
+
+/* ==========================================================
+   LEFT SIDE – CONTENT
+========================================================== */
+
+.life-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.life-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+    color: #22D3EE;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.life-eyebrow-line {
+    width: 64px;
+    height: 1.5px;
+    background: linear-gradient(90deg, #22D3EE, transparent);
+}
+
+.life-left h2 {
+    margin: 0 0 20px;
+    color: #FFFFFF;
+    font-size: clamp(2.15rem, 3.8vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.9px;
+}
+
+.life-opp-gradient {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(90deg, #22D3EE, #3B82F6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.life-opp-swoosh {
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 12px;
+    pointer-events: none;
+}
+
+.life-desc {
+    max-width: 500px;
+    margin: 0 0 28px;
+    color: #CBD5E1;
+    font-size: 15.5px;
+    line-height: 1.65;
+}
+
+.life-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.life-btn-primary,
+.life-btn-secondary {
+    min-height: 46px;
+    padding: 0 24px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        transform 0.28s ease,
+        box-shadow 0.28s ease,
+        background 0.28s ease,
+        border-color 0.28s ease;
+}
+
+.life-btn-primary {
+    border: none;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #06B6D4, #2563EB);
+    box-shadow: 0 10px 26px rgba(6, 182, 212, 0.32);
+}
+
+.life-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(34, 211, 238, 0.42);
+}
+
+.life-btn-secondary {
+    color: #F1F5F9;
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.life-btn-secondary:hover {
+    transform: translateY(-2px);
+    background: rgba(14, 116, 144, 0.24);
+    border-color: #22D3EE;
+}
+
+.life-btn-icon {
+    font-size: 15px;
+}
+
+
+/* ==========================================================
+   RIGHT SIDE – 3D LAPTOP SHOWCASE
+========================================================== */
+
+.life-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.life-laptop-stage {
+    position: relative;
+    width: 440px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.life-orbit-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    animation: lifeOrbitSpin 32s linear infinite;
+}
+
+@keyframes lifeOrbitSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.life-orb-icon {
+    position: absolute;
+    z-index: 5;
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4), 0 0 16px rgba(34, 211, 238, 0.2);
+    color: #E2E8F0;
+    font-size: 19px;
+    animation: lifeOrbFloat 4.2s ease-in-out infinite;
+}
+
+.life-orb--top { top: 14px; left: 50%; margin-left: -23px; }
+.life-orb--tl { top: 82px; left: 32px; }
+.life-orb--bl { bottom: 88px; left: 16px; }
+.life-orb--tr { top: 44px; right: 34px; }
+.life-orb--br { bottom: 92px; right: 16px; }
+
+@keyframes lifeOrbFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.life-laptop-float {
+    position: relative;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    perspective: 900px;
+    animation: lifeLaptopFloat 4.8s ease-in-out infinite;
+}
+
+@keyframes lifeLaptopFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.life-laptop-lid {
+    width: 224px;
+    height: 146px;
+    padding: 7px;
+    border-radius: 14px 14px 6px 6px;
+    background: linear-gradient(145deg, #334155, #0F172A);
+    border: 1.5px solid rgba(125, 211, 252, 0.45);
+    box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.55),
+        0 0 26px rgba(34, 211, 238, 0.22);
+    transform: rotateY(-8deg) rotateX(4deg);
+}
+
+.life-laptop-screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+        circle at 50% 45%,
+        rgba(37, 99, 235, 0.45),
+        #071026 78%
+    );
+    box-shadow: inset 0 0 20px rgba(34, 211, 238, 0.28);
+}
+
+.life-laptop-logo {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.45));
+}
+
+.life-laptop-base {
+    width: 256px;
+    height: 36px;
+    margin-top: -2px;
+    border-radius: 4px 4px 14px 14px;
+    background: linear-gradient(180deg, #94A3B8, #334155 55%, #1E293B);
+    border-top: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.55);
+    transform: rotateX(56deg) rotateY(-4deg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.life-laptop-keyboard {
+    width: 76%;
+    height: 14px;
+    border-radius: 3px;
+    background: rgba(15, 23, 42, 0.72);
+}
+
+.life-laptop-trackpad {
+    width: 28%;
+    height: 8px;
+    border-radius: 2px;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.life-platform {
+    position: relative;
+    margin-top: 6px;
+    width: 300px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.life-platform-ring {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.life-platform-ring-outer {
+    width: 300px;
+    height: 56px;
+    border: 2px solid rgba(34, 211, 238, 0.55);
+    background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.35), transparent 72%);
+    box-shadow: 0 0 28px rgba(34, 211, 238, 0.32);
+}
+
+.life-platform-ring-inner {
+    width: 210px;
+    height: 36px;
+    border: 1.5px solid rgba(99, 102, 241, 0.55);
+    background: rgba(34, 211, 238, 0.12);
+}
+
+
+/* ==========================================================
+   BOTTOM FOUR FEATURE CARDS
+========================================================== */
+
+.life-cards-wrap {
+    position: relative;
+    margin-top: 44px;
+    padding-bottom: 24px;
+}
+
+.life-cards-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.life-feature-card {
+    position: relative;
+    height: 100%;
+    padding: 24px 20px;
+    border-radius: 18px;
+    background: linear-gradient(
+        165deg,
+        rgba(15, 26, 52, 0.88),
+        rgba(8, 15, 32, 0.94)
+    );
+    border: 1px solid color-mix(in srgb, var(--lc-accent) 42%, rgba(255, 255, 255, 0.1));
+    box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.32),
+        0 0 18px var(--lc-soft),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition:
+        transform 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+.life-feature-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--lc-accent);
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.42),
+        0 0 24px var(--lc-soft);
+}
+
+.life-card-icon {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--lc-soft);
+    border: 1px solid color-mix(in srgb, var(--lc-accent) 45%, transparent);
+    color: var(--lc-accent);
+    font-size: 20px;
+}
+
+.life-feature-card h3 {
+    margin: 0 0 8px;
+    color: #FFFFFF;
+    font-size: 16.5px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.life-feature-card p {
+    margin: 0;
+    color: #CBD5E1;
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+.life-card-node {
+    position: absolute;
+    left: 50%;
+    bottom: -24px;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #22D3EE;
+    box-shadow: 0 0 12px #22D3EE;
+}
+
+.life-cards-connector {
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: 4px;
+    height: 1.5px;
+    background: linear-gradient(90deg, rgba(34, 211, 238, 0.35), #22D3EE, rgba(34, 211, 238, 0.35));
+    z-index: 1;
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET & MOBILE
+========================================================== */
+
+@media (max-width: 1080px) {
+    .life-wrapper {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .life-left {
+        align-items: center;
+        text-align: center;
+    }
+
+    .life-buttons {
+        justify-content: center;
+    }
+
+    .life-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .life-card-node,
+    .life-cards-connector {
+        display: none;
+    }
+
+    .life-cards-wrap {
+        padding-bottom: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .life-section {
+        padding: 54px 0 60px;
+    }
+
+    .life-laptop-stage {
+        width: 310px;
+        height: 280px;
+    }
+
+    .life-orb-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .life-orb--tl { top: 56px; left: 14px; }
+    .life-orb--bl { bottom: 64px; left: 8px; }
+    .life-orb--tr { top: 32px; right: 14px; }
+    .life-orb--br { bottom: 66px; right: 8px; }
+
+    .life-laptop-lid {
+        width: 176px;
+        height: 114px;
+    }
+
+    .life-laptop-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .life-laptop-base {
+        width: 204px;
+        height: 28px;
+    }
+
+    .life-platform {
+        width: 240px;
+    }
+
+    .life-platform-ring-outer {
+        width: 240px;
+        height: 44px;
+    }
+
+    .life-platform-ring-inner {
+        width: 168px;
+        height: 28px;
+    }
+
+    .life-buttons {
+        width: 100%;
+    }
+
+    .life-btn-primary,
+    .life-btn-secondary {
+        width: 100%;
+    }
+
+    .life-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .life-feature-card:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .life-wave-bottom,
+    .life-orbit-svg,
+    .life-orb-icon,
+    .life-laptop-float {
+        animation: none;
+    }
+
+    .life-feature-card,
+    .life-btn-primary,
+    .life-btn-secondary {
+        transition: none;
+    }
+}

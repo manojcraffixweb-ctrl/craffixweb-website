@@ -1,0 +1,114 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border: none;
+    outline: none;
+    cursor: pointer;
+
+    font-weight: 600;
+    border-radius: 12px;
+
+    transition: all .3s ease;
+
+    text-decoration: none;
+}
+
+/* ===========================
+   Variants
+=========================== */
+
+.btn.primary {
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color: #fff;
+}
+
+.btn.primary:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: var(--shadow);
+
+}
+
+.btn.outline {
+
+    background: transparent;
+
+    border: 2px solid var(--primary);
+
+    color: var(--primary);
+
+}
+
+.btn.outline:hover {
+
+    background: var(--primary);
+
+    color: #fff;
+
+}
+
+.btn.secondary {
+
+    background: var(--surface-light);
+
+    color: var(--text);
+
+    border: 1px solid var(--border);
+
+}
+
+.btn.secondary:hover {
+
+    border-color: var(--primary);
+
+}
+
+/* ===========================
+   Sizes
+=========================== */
+
+.btn.small {
+
+    padding: 10px 20px;
+
+    font-size: 14px;
+
+}
+
+.btn.medium {
+
+    padding: 14px 30px;
+
+    font-size: 15px;
+
+}
+
+.btn.large {
+
+    padding: 18px 38px;
+
+    font-size: 17px;
+
+}
+
+/* ===========================
+   Disabled
+=========================== */
+
+.btn:disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+}

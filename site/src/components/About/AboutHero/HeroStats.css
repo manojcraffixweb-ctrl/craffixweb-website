@@ -1,0 +1,168 @@
+/* ==========================================================
+   CRAFFIXWEB - HERO STATS
+========================================================== */
+
+.hero-stats {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+}
+
+
+/* ==========================================================
+   CARD
+========================================================== */
+
+.hero-stat-card {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 26px;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.85),
+        rgba(30, 58, 138, 0.24)
+    );
+    border: 1px solid rgba(96, 165, 250, 0.26);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow:
+        0 14px 34px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hero-stat-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(96, 165, 250, 0.65);
+    box-shadow:
+        0 20px 42px rgba(0, 0, 0, 0.36),
+        0 0 26px rgba(59, 130, 246, 0.2);
+}
+
+
+/* ==========================================================
+   ICON
+========================================================== */
+
+.hero-stat-icon {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+    color: #FFFFFF;
+    font-size: 21px;
+}
+
+
+/* ==========================================================
+   CONTENT
+========================================================== */
+
+.hero-stat-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-stat-content h3 {
+    margin: 0 0 4px;
+    color: #FFFFFF;
+    font-size: 27px;
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+
+.hero-stat-content span {
+    color: #CBD5E1;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 960px) {
+    .hero-stats {
+        gap: 16px;
+        margin-top: 40px;
+    }
+
+    .hero-stat-card {
+        padding: 18px 18px;
+        gap: 14px;
+    }
+
+    .hero-stat-icon {
+        width: 48px;
+        height: 48px;
+        flex: 0 0 48px;
+        font-size: 19px;
+    }
+
+    .hero-stat-content h3 {
+        font-size: 23px;
+    }
+
+    .hero-stat-content span {
+        font-size: 12.5px;
+    }
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 768px) {
+    .hero-stats {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 32px auto 0;
+        gap: 12px;
+    }
+
+    .hero-stat-card {
+        width: 100%;
+        padding: 16px 18px;
+        border-radius: 15px;
+    }
+
+    .hero-stat-icon {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+        border-radius: 12px;
+        font-size: 18px;
+    }
+
+    .hero-stat-content h3 {
+        font-size: 22px;
+    }
+
+    .hero-stat-content span {
+        font-size: 13px;
+    }
+
+    .hero-stat-card:hover {
+        transform: none;
+    }
+}

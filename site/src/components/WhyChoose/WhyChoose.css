@@ -1,0 +1,786 @@
+/* ==========================================================
+   CRAFFIXWEB - WHY CHOOSE US (REFINED ASYMMETRIC BENTO)
+========================================================== */
+
+.why-section {
+  position: relative;
+  width: 100%;
+  padding: 70px 0 76px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(30, 144, 255, 0.08) 0%, transparent 44%),
+    radial-gradient(circle at 86% 78%, rgba(139, 92, 246, 0.08) 0%, transparent 44%),
+    linear-gradient(180deg, #020b1d 0%, #041029 52%, #020b1d 100%);
+}
+
+.why-section-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1240px, 92%);
+  margin: 0 auto;
+}
+
+/* ==========================================================
+   SECTION HEADING
+========================================================== */
+
+.why-section-heading {
+  max-width: 700px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.why-section-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 14px;
+  margin-bottom: 12px;
+  border-radius: 999px;
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.24);
+  color: #38bdf8;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.why-section-heading h2 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: clamp(2rem, 3.5vw, 2.7rem);
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+}
+
+.why-heading-gradient {
+  background: linear-gradient(90deg, #00e5ff 0%, #3b82f6 52%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.why-section-heading p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #cbd5e1;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+/* ==========================================================
+   12-COLUMN ASYMMETRIC BENTO GRID
+========================================================== */
+
+.why-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.why-bento-slot {
+  display: flex;
+}
+
+.slot-client-first {
+  grid-column: span 7;
+}
+
+.slot-fast-delivery {
+  grid-column: span 5;
+}
+
+.slot-quality-security {
+  grid-column: span 5;
+}
+
+.slot-transparent-comm {
+  grid-column: span 7;
+}
+
+.slot-post-launch {
+  grid-column: span 5;
+}
+
+.slot-innovative {
+  grid-column: span 7;
+}
+
+/* ==========================================================
+   BASE CARD SHELL
+========================================================== */
+
+.why-bento-card {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 18px;
+  background: linear-gradient(155deg, rgba(10, 24, 54, 0.84) 0%, rgba(4, 14, 34, 0.94) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.13);
+  box-shadow: 0 10px 24px rgba(1, 6, 18, 0.36);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.why-bento-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(0, 229, 255, 0.5), rgba(30, 144, 255, 0.35), rgba(139, 92, 246, 0.45));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.why-bento-card:hover {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow: 0 16px 32px rgba(1, 6, 18, 0.48), 0 0 18px rgba(30, 144, 255, 0.12);
+}
+
+.why-bento-card:hover::before {
+  opacity: 1;
+}
+
+.why-card-copy {
+  position: relative;
+  z-index: 2;
+}
+
+.why-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.why-card-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  color: #00e5ff;
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.24);
+  transition: transform 0.25s ease;
+}
+
+.why-bento-card:hover .why-card-icon-box {
+  transform: translateY(-2px) scale(1.04);
+}
+
+.why-card-num {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: rgba(148, 163, 184, 0.75);
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.why-card-title {
+  margin: 0 0 7px;
+  font-size: 1.16rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.why-card-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: #94a3b8;
+}
+
+/* Wide horizontal cards on Desktop */
+.why-variant-client-first,
+.why-variant-transparent-comm,
+.why-variant-innovative {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  align-items: center;
+  gap: 18px;
+}
+
+.why-visual {
+  position: relative;
+  z-index: 2;
+  border-radius: 14px;
+  background: rgba(2, 11, 29, 0.62);
+  border: 1px solid rgba(56, 189, 248, 0.13);
+  overflow: hidden;
+}
+
+/* ==========================================================
+   01. CLIENT FIRST APPROACH - CONNECTED NODES
+========================================================== */
+
+.why-variant-client-first {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(0, 229, 255, 0.11) 0%, transparent 55%),
+    linear-gradient(145deg, rgba(12, 30, 68, 0.9) 0%, rgba(4, 15, 38, 0.95) 100%);
+  border-color: rgba(0, 229, 255, 0.2);
+}
+
+.why-visual-client {
+  height: 152px;
+}
+
+.client-net-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.client-conn-line {
+  stroke-dasharray: 5 5;
+  animation: whyLineFlow 14s linear infinite;
+}
+
+@keyframes whyLineFlow {
+  to { stroke-dashoffset: -120; }
+}
+
+.client-hub-node {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(0, 229, 255, 0.18), rgba(30, 144, 255, 0.22));
+  border: 1px solid rgba(0, 229, 255, 0.42);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.16);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.client-sat-node {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(11, 25, 56, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  color: #7dd3fc;
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.sat-1 { top: 12px; left: 12px; }
+.sat-2 { top: 12px; right: 12px; }
+.sat-3 { bottom: 12px; left: 14px; }
+.sat-4 { bottom: 12px; right: 14px; }
+
+/* ==========================================================
+   02. FAST DELIVERY - ANIMATED TIMELINE
+========================================================== */
+
+.why-variant-fast-delivery .why-card-icon-box {
+  color: #60a5fa;
+  background: rgba(30, 144, 255, 0.12);
+  border-color: rgba(59, 130, 246, 0.28);
+}
+
+.why-visual-timeline {
+  padding: 15px 14px 13px;
+}
+
+.timeline-track {
+  position: relative;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.timeline-progress-fill {
+  width: 72%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1e90ff, #00e5ff);
+  position: relative;
+}
+
+.timeline-progress-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  animation: whyProgressSweep 2.6s ease-in-out infinite;
+}
+
+@keyframes whyProgressSweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(140%); }
+}
+
+.timeline-milestones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.milestone-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+}
+
+.milestone-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #94a3b8;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.milestone-step.done .milestone-dot {
+  color: #020b1d;
+  background: #00e5ff;
+  border-color: #00e5ff;
+}
+
+.milestone-step.active .milestone-dot {
+  color: #ffffff;
+  background: #1e90ff;
+  border-color: #60a5fa;
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.45);
+}
+
+.milestone-label {
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+/* ==========================================================
+   03. QUALITY & SECURITY - 3D-STYLE SHIELD
+========================================================== */
+
+.why-visual-shield {
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.shield-glow-aura {
+  position: absolute;
+  top: 8px;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.18), transparent 70%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+.shield-3d-shell {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+}
+
+.shield-orbit-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px dashed rgba(0, 229, 255, 0.34);
+  animation: whyShieldSpin 24s linear infinite;
+}
+
+@keyframes whyShieldSpin {
+  to { transform: rotate(360deg); }
+}
+
+.shield-core {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(30, 144, 255, 0.24), rgba(0, 229, 255, 0.12));
+  border: 1px solid rgba(0, 229, 255, 0.4);
+  box-shadow:
+    inset 0 1px 8px rgba(255, 255, 255, 0.14),
+    0 8px 18px rgba(0, 229, 255, 0.16);
+  display: grid;
+  place-items: center;
+}
+
+.shield-main-ico {
+  font-size: 1.8rem;
+  color: #38bdf8;
+}
+
+.security-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.sec-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: #7dd3fc;
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+/* ==========================================================
+   04. TRANSPARENT COMMUNICATION - CHAT BUBBLES
+========================================================== */
+
+.why-visual-chat {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chat-bubble {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(15, 32, 68, 0.74);
+  border: 1px solid rgba(56, 189, 248, 0.15);
+}
+
+.chat-bubble.outgoing {
+  justify-content: space-between;
+  background: rgba(30, 144, 255, 0.12);
+  border-color: rgba(59, 130, 246, 0.24);
+}
+
+.chat-avatar,
+.chat-send-ico {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #020b1d;
+  background: linear-gradient(135deg, #00e5ff, #3b82f6);
+}
+
+.chat-send-ico {
+  color: #7dd3fc;
+  background: rgba(0, 229, 255, 0.14);
+}
+
+.chat-meta {
+  display: block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin-bottom: 1px;
+}
+
+.chat-msg p {
+  margin: 0;
+  font-size: 0.72rem;
+  color: #e2e8f0;
+  line-height: 1.35;
+}
+
+.chat-live-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: #94a3b8;
+  padding-top: 2px;
+}
+
+.chat-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #34d399;
+}
+
+/* ==========================================================
+   05. POST LAUNCH SUPPORT - 24/7 DASHBOARD
+========================================================== */
+
+.why-visual-support {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.support-dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.support-badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #34d399;
+}
+
+.support-pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #34d399;
+  animation: whyPulse 2s ease-in-out infinite;
+}
+
+@keyframes whyPulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.3); opacity: 1; }
+}
+
+.support-sla {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.63rem;
+  font-weight: 700;
+  color: #7dd3fc;
+  background: rgba(0, 229, 255, 0.09);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+.support-dash-body {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.support-headset-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 1.12rem;
+  color: #00e5ff;
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.24);
+  flex-shrink: 0;
+}
+
+.support-metrics {
+  flex: 1;
+}
+
+.support-metric-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: #cbd5e1;
+  margin-bottom: 5px;
+}
+
+.support-metric-row strong {
+  color: #ffffff;
+}
+
+.support-uptime-bar {
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.support-uptime-bar span {
+  display: block;
+  width: 96%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #10b981, #00e5ff);
+}
+
+/* ==========================================================
+   06. INNOVATIVE SOLUTIONS - AI NETWORK
+========================================================== */
+
+.why-variant-innovative {
+  background:
+    radial-gradient(circle at 86% 24%, rgba(168, 85, 247, 0.14) 0%, transparent 54%),
+    radial-gradient(circle at 18% 85%, rgba(0, 229, 255, 0.08) 0%, transparent 50%),
+    linear-gradient(145deg, rgba(14, 24, 62, 0.9) 0%, rgba(5, 12, 34, 0.95) 100%);
+  border-color: rgba(168, 85, 247, 0.22);
+}
+
+.why-variant-innovative .why-card-icon-box {
+  color: #c084fc;
+  background: rgba(168, 85, 247, 0.12);
+  border-color: rgba(168, 85, 247, 0.28);
+}
+
+.why-visual-ai {
+  height: 148px;
+}
+
+.ai-net-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ai-net-path {
+  stroke-dasharray: 5 5;
+  animation: whyLineFlow 12s linear infinite;
+}
+
+.ai-core-node {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.24), rgba(0, 229, 255, 0.18));
+  border: 1px solid rgba(168, 85, 247, 0.44);
+  box-shadow: 0 0 16px rgba(139, 92, 246, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.ai-orbit-tag {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(10, 18, 44, 0.9);
+  border: 1px solid rgba(168, 85, 247, 0.24);
+  color: #e9d5ff;
+  font-size: 0.64rem;
+  font-weight: 600;
+}
+
+.ai-orbit-tag.t1 { top: 12px; left: 12px; }
+.ai-orbit-tag.t2 { top: 12px; right: 12px; }
+.ai-orbit-tag.t3 { bottom: 12px; left: 12px; }
+.ai-orbit-tag.t4 { bottom: 12px; right: 12px; }
+
+/* ==========================================================
+   RESPONSIVE BREAKPOINTS
+========================================================== */
+
+@media (max-width: 1024px) {
+  .why-bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .slot-client-first,
+  .slot-fast-delivery,
+  .slot-quality-security,
+  .slot-transparent-comm,
+  .slot-post-launch,
+  .slot-innovative {
+    grid-column: span 1;
+  }
+
+  .why-variant-client-first,
+  .why-variant-transparent-comm,
+  .why-variant-innovative {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .why-section {
+    padding: 54px 0 60px;
+  }
+
+  .why-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .why-bento-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .why-bento-card {
+    padding: 18px;
+    gap: 14px;
+  }
+}
+
+/* ==========================================================
+   ACCESSIBILITY: REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .client-conn-line,
+  .timeline-progress-fill::after,
+  .shield-orbit-ring,
+  .support-pulse-dot,
+  .ai-net-path {
+    animation: none !important;
+  }
+
+  .why-bento-card,
+  .why-bento-card::before,
+  .why-card-icon-box {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,594 @@
+/* ==========================================================
+   CRAFFIXWEB - TECHNOLOGIES
+========================================================== */
+
+.technologies-section{
+    position:relative;
+
+    width:100%;
+
+    padding:80px 0;
+
+    overflow:hidden;
+
+    background:transparent;
+}
+
+
+/* ==========================================================
+   MARQUEE WRAPPER
+========================================================== */
+
+.tech-marquee-wrapper{
+    position:relative;
+
+    width:100%;
+
+    margin-top:45px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+}
+
+
+/* ==========================================================
+   MARQUEE
+========================================================== */
+
+.marquee{
+    position:relative;
+
+    width:100%;
+
+    overflow:hidden;
+
+    /*
+       Soft fade on desktop edges
+    */
+
+    -webkit-mask-image:
+        linear-gradient(
+            to right,
+            transparent 0%,
+            #000 6%,
+            #000 94%,
+            transparent 100%
+        );
+
+    mask-image:
+        linear-gradient(
+            to right,
+            transparent 0%,
+            #000 6%,
+            #000 94%,
+            transparent 100%
+        );
+}
+
+
+/* ==========================================================
+   TRACK
+========================================================== */
+
+.marquee-track{
+    width:max-content;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:46px;
+
+    will-change:transform;
+}
+
+
+/* ==========================================================
+   DIRECTIONS
+========================================================== */
+
+.left .marquee-track{
+    animation:
+        scrollLeft
+        35s
+        linear
+        infinite;
+}
+
+
+.right .marquee-track{
+    animation:
+        scrollRight
+        35s
+        linear
+        infinite;
+}
+
+
+/* ==========================================================
+   PAUSE
+========================================================== */
+
+@media (hover:hover){
+
+    .marquee:hover .marquee-track{
+        animation-play-state:paused;
+    }
+
+}
+
+
+/* ==========================================================
+   TECHNOLOGY ITEM
+
+   IMPORTANT:
+   NO BLUE BACKGROUND
+========================================================== */
+
+.tech-pill{
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:8px 4px;
+
+    background:transparent !important;
+
+    background-color:transparent !important;
+
+    background-image:none !important;
+
+    border:none !important;
+
+    border-radius:0 !important;
+
+    box-shadow:none !important;
+
+    outline:none;
+
+    white-space:nowrap;
+
+    transition:
+        transform .3s ease;
+}
+
+
+/* ==========================================================
+   TECHNOLOGY ICON
+
+   IMPORTANT:
+   ICON ONLY - NO BOX / NO CIRCLE / NO GRADIENT
+========================================================== */
+
+.tech-icon{
+    width:40px;
+    height:40px;
+
+    flex:0 0 40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:0;
+    padding:0;
+
+    background:transparent !important;
+
+    background-color:transparent !important;
+
+    background-image:none !important;
+
+    border:none !important;
+
+    border-radius:0 !important;
+
+    box-shadow:none !important;
+
+    outline:none;
+
+    transition:
+        transform .3s ease,
+        filter .3s ease;
+}
+
+
+/*
+   React Icons
+*/
+
+.tech-icon svg{
+    width:34px;
+    height:34px;
+
+    display:block;
+
+    background:transparent !important;
+
+    border:none !important;
+
+    box-shadow:none !important;
+}
+
+
+/* ==========================================================
+   NAME
+========================================================== */
+
+.tech-name{
+    color:#F8FAFC;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    line-height:1;
+
+    letter-spacing:.2px;
+
+    transition:
+        color .3s ease;
+}
+
+
+/* ==========================================================
+   HOVER
+========================================================== */
+
+@media (hover:hover){
+
+    .tech-pill:hover{
+        transform:translateY(-3px);
+    }
+
+    .tech-pill:hover .tech-icon{
+        transform:scale(1.12);
+
+        filter:
+            drop-shadow(
+                0 5px 10px
+                rgba(59,130,246,.18)
+            );
+    }
+
+    .tech-pill:hover .tech-name{
+        color:#60A5FA;
+    }
+
+}
+
+
+/* ==========================================================
+   ANIMATION
+========================================================== */
+
+@keyframes scrollLeft{
+
+    from{
+        transform:translate3d(0,0,0);
+    }
+
+    to{
+        transform:translate3d(-50%,0,0);
+    }
+
+}
+
+
+@keyframes scrollRight{
+
+    from{
+        transform:translate3d(-50%,0,0);
+    }
+
+    to{
+        transform:translate3d(0,0,0);
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL DESKTOP
+========================================================== */
+
+@media (max-width:1100px){
+
+    .technologies-section{
+        padding:70px 0;
+    }
+
+    .tech-marquee-wrapper{
+        margin-top:40px;
+
+        gap:21px;
+    }
+
+    .marquee-track{
+        gap:38px;
+    }
+
+    .tech-icon{
+        width:38px;
+        height:38px;
+
+        flex-basis:38px;
+    }
+
+    .tech-icon svg{
+        width:32px;
+        height:32px;
+    }
+
+    .tech-name{
+        font-size:14px;
+    }
+
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width:768px){
+
+    .technologies-section{
+        padding:60px 0;
+    }
+
+    .tech-marquee-wrapper{
+        margin-top:34px;
+
+        gap:18px;
+    }
+
+    .marquee{
+        /*
+           Smaller fade so technologies don't
+           disappear too early on tablet.
+        */
+
+        -webkit-mask-image:
+            linear-gradient(
+                to right,
+                transparent 0%,
+                #000 3%,
+                #000 97%,
+                transparent 100%
+            );
+
+        mask-image:
+            linear-gradient(
+                to right,
+                transparent 0%,
+                #000 3%,
+                #000 97%,
+                transparent 100%
+            );
+    }
+
+    .marquee-track{
+        gap:30px;
+    }
+
+    .tech-pill{
+        gap:9px;
+
+        padding:6px 2px;
+    }
+
+    .tech-icon{
+        width:34px;
+        height:34px;
+
+        flex:0 0 34px;
+    }
+
+    .tech-icon svg{
+        width:29px;
+        height:29px;
+    }
+
+    .tech-name{
+        font-size:13px;
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+   430px - 600px
+========================================================== */
+
+@media (max-width:600px){
+
+    .technologies-section{
+        padding:50px 0;
+    }
+
+    .tech-marquee-wrapper{
+        margin-top:30px;
+
+        gap:16px;
+    }
+
+    /*
+       Don't use a large desktop fade on phones.
+    */
+
+    .marquee{
+        -webkit-mask-image:
+            linear-gradient(
+                to right,
+                transparent 0%,
+                #000 2%,
+                #000 98%,
+                transparent 100%
+            );
+
+        mask-image:
+            linear-gradient(
+                to right,
+                transparent 0%,
+                #000 2%,
+                #000 98%,
+                transparent 100%
+            );
+    }
+
+    .marquee-track{
+        gap:25px;
+    }
+
+    /*
+       Slightly slower on mobile because the
+       viewport is much narrower.
+    */
+
+    .left .marquee-track{
+        animation-duration:30s;
+    }
+
+    .right .marquee-track{
+        animation-duration:30s;
+    }
+
+    .tech-pill{
+        gap:8px;
+
+        padding:5px 2px;
+    }
+
+    .tech-icon{
+        width:31px;
+        height:31px;
+
+        flex:0 0 31px;
+    }
+
+    .tech-icon svg{
+        width:27px;
+        height:27px;
+    }
+
+    .tech-name{
+        font-size:12px;
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   360px - 430px
+========================================================== */
+
+@media (max-width:430px){
+
+    .technologies-section{
+        padding:44px 0;
+    }
+
+    .tech-marquee-wrapper{
+        margin-top:27px;
+
+        gap:14px;
+    }
+
+    .marquee-track{
+        gap:21px;
+    }
+
+    .tech-pill{
+        gap:7px;
+
+        padding:4px 1px;
+    }
+
+    .tech-icon{
+        width:29px;
+        height:29px;
+
+        flex:0 0 29px;
+    }
+
+    .tech-icon svg{
+        width:25px;
+        height:25px;
+    }
+
+    .tech-name{
+        font-size:11.5px;
+    }
+
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+   320px - 360px
+========================================================== */
+
+@media (max-width:360px){
+
+    .technologies-section{
+        padding:40px 0;
+    }
+
+    .tech-marquee-wrapper{
+        margin-top:24px;
+
+        gap:13px;
+    }
+
+    .marquee-track{
+        gap:18px;
+    }
+
+    .tech-pill{
+        gap:6px;
+    }
+
+    .tech-icon{
+        width:27px;
+        height:27px;
+
+        flex:0 0 27px;
+    }
+
+    .tech-icon svg{
+        width:23px;
+        height:23px;
+    }
+
+    .tech-name{
+        font-size:11px;
+    }
+
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .left .marquee-track,
+    .right .marquee-track{
+        animation:none;
+    }
+
+}

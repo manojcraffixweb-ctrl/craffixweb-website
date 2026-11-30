@@ -1,0 +1,262 @@
+/* ==========================================
+   PORTFOLIO FAQ
+========================================== */
+
+.portfolio-faq{
+    position:relative;
+    padding:68px 0;
+    background:var(--surface);
+    overflow:hidden;
+}
+
+/* Background Glow */
+
+.portfolio-faq::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    left:-220px;
+    top:-220px;
+    background:#2563EB;
+    opacity:.08;
+    filter:blur(180px);
+    border-radius:50%;
+}
+
+.portfolio-faq::after{
+    content:"";
+    position:absolute;
+    width:480px;
+    height:480px;
+    right:-220px;
+    bottom:-220px;
+    background:#06B6D4;
+    opacity:.08;
+    filter:blur(180px);
+    border-radius:50%;
+}
+
+/* ==========================================
+   WRAPPER
+========================================== */
+
+.portfolio-faq-wrapper{
+
+    max-width:900px;
+
+    margin:70px auto 0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================================
+   ITEM
+========================================== */
+
+.portfolio-faq-item{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+}
+
+.portfolio-faq-item::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:linear-gradient(
+        90deg,
+        #2563EB,
+        #06B6D4
+    );
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.35s;
+
+}
+
+.portfolio-faq-item:hover{
+
+    border-color:#3B82F6;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 45px rgba(37,99,235,.18);
+
+}
+
+.portfolio-faq-item.active{
+
+    border-color:#3B82F6;
+
+    box-shadow:0 20px 50px rgba(37,99,235,.22);
+
+}
+
+.portfolio-faq-item.active::before{
+
+    transform:scaleX(1);
+
+}
+
+/* ==========================================
+   QUESTION
+========================================== */
+
+.portfolio-faq-question{
+
+    width:100%;
+
+    padding:26px 30px;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    cursor:pointer;
+
+    text-align:left;
+
+    font-size:19px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.portfolio-faq-question:hover{
+
+    color:#60A5FA;
+
+}
+
+/* ==========================================
+   ICON
+========================================== */
+
+.portfolio-faq-question svg{
+
+    font-size:22px;
+
+    color:#60A5FA;
+
+    transition:.35s;
+
+    flex-shrink:0;
+
+    margin-left:20px;
+
+}
+
+.portfolio-faq-item.active .portfolio-faq-question svg{
+
+    transform:rotate(180deg);
+
+}
+
+/* ==========================================
+   ANSWER
+========================================== */
+
+.portfolio-faq-answer{
+
+    padding:0 30px 28px;
+
+}
+
+.portfolio-faq-answer p{
+
+    color:#AEBFD6;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.portfolio-faq{
+
+padding:90px 0;
+
+}
+
+.portfolio-faq-wrapper{
+
+margin-top:50px;
+
+gap:18px;
+
+}
+
+.portfolio-faq-question{
+
+padding:22px;
+
+font-size:17px;
+
+}
+
+.portfolio-faq-answer{
+
+padding:0 22px 22px;
+
+}
+
+.portfolio-faq-question svg{
+
+font-size:20px;
+
+}
+
+}

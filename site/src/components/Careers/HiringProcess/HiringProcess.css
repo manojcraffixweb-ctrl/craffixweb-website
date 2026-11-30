@@ -1,0 +1,293 @@
+/* ==========================================================
+   CRAFFIXWEB - HIRING PROCESS (HORIZONTAL TIMELINE)
+========================================================== */
+
+.hiring-process {
+    position: relative;
+    width: 100%;
+    padding: 58px 0 64px;
+    overflow: hidden;
+    background: #050B18;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hp-container {
+    position: relative;
+    z-index: 2;
+    width: min(1240px, 92%);
+    margin: 0 auto;
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.hp-header {
+    max-width: 680px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.hp-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    color: #38BDF8;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+}
+
+.hp-header h2 {
+    margin: 12px 0 10px;
+    color: #FFFFFF;
+    font-size: clamp(1.85rem, 3.4vw, 2.65rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.6px;
+}
+
+.hp-header p {
+    margin: 0;
+    color: #94A3B8;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================================
+   HORIZONTAL CONNECTED TIMELINE
+========================================================== */
+
+.hp-timeline {
+    position: relative;
+    width: 100%;
+}
+
+.hp-line-track {
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    top: 23px;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(
+        90deg,
+        rgba(34, 211, 238, 0.35),
+        rgba(59, 130, 246, 0.7),
+        rgba(34, 211, 238, 0.35)
+    );
+    overflow: hidden;
+    z-index: 1;
+}
+
+.hp-line-pulse {
+    display: block;
+    width: 120px;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #FFFFFF, transparent);
+    animation: hpLinePulse 3.8s linear infinite;
+}
+
+@keyframes hpLinePulse {
+    0% {
+        transform: translateX(-140px);
+    }
+    100% {
+        transform: translateX(980px);
+    }
+}
+
+.hp-steps-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.hp-step-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hp-node-wrap {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hp-step-node {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #06B6D4, #2563EB);
+    border: 3px solid #050B18;
+    box-shadow: 0 0 0 1.5px rgba(56, 189, 248, 0.55), 0 8px 20px rgba(6, 182, 212, 0.3);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.hp-step-card:hover .hp-step-node {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 2px #38BDF8, 0 10px 26px rgba(56, 189, 248, 0.45);
+}
+
+.hp-card-body {
+    width: 100%;
+    height: 100%;
+    padding: 22px 20px;
+    border-radius: 18px;
+    background: linear-gradient(
+        160deg,
+        rgba(15, 25, 48, 0.86),
+        rgba(9, 15, 32, 0.94)
+    );
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.26),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition:
+        transform 0.28s ease,
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+}
+
+.hp-step-card:hover .hp-card-body {
+    transform: translateY(-4px);
+    border-color: rgba(56, 189, 248, 0.45);
+    box-shadow:
+        0 18px 36px rgba(0, 0, 0, 0.36),
+        0 0 20px rgba(56, 189, 248, 0.12);
+}
+
+.hp-card-icon {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: #38BDF8;
+    font-size: 19px;
+}
+
+.hp-card-body h3 {
+    margin: 0 0 8px;
+    color: #FFFFFF;
+    font-size: 16.5px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.hp-card-body p {
+    margin: 0;
+    color: #CBD5E1;
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET & MOBILE
+========================================================== */
+
+@media (max-width: 980px) {
+    .hp-line-track {
+        display: none;
+    }
+
+    .hp-steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+@media (max-width: 640px) {
+    .hiring-process {
+        padding: 48px 0 54px;
+    }
+
+    .hp-header {
+        margin-bottom: 28px;
+    }
+
+    .hp-timeline {
+        padding-left: 58px;
+    }
+
+    .hp-line-track {
+        display: block;
+        left: 22px;
+        right: auto;
+        top: 22px;
+        bottom: 22px;
+        width: 2px;
+        height: auto;
+        background: linear-gradient(180deg, #22D3EE, #3B82F6);
+    }
+
+    .hp-line-pulse {
+        display: none;
+    }
+
+    .hp-steps-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .hp-step-card {
+        position: relative;
+        align-items: stretch;
+    }
+
+    .hp-node-wrap {
+        position: absolute;
+        left: -58px;
+        top: 18px;
+        margin-bottom: 0;
+    }
+
+    .hp-card-body {
+        align-items: flex-start;
+        text-align: left;
+        padding: 18px;
+    }
+
+    .hp-step-card:hover .hp-card-body,
+    .hp-step-card:hover .hp-step-node {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hp-line-pulse {
+        animation: none;
+    }
+
+    .hp-card-body,
+    .hp-step-node {
+        transition: none;
+    }
+}

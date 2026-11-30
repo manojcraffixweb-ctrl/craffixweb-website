@@ -1,0 +1,253 @@
+/* ==========================================================
+   CRAFFIXWEB - CAREER APPLICATION FORM (FULL-WIDTH COMPACT)
+========================================================== */
+
+.talent-network--compact {
+    width: 100%;
+    padding: 24px 26px;
+    border-radius: 16px;
+    background: rgba(12, 20, 40, 0.8);
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.talent-compact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.talent-compact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.talent-compact-form input[type="text"],
+.talent-compact-form input[type="email"],
+.talent-compact-form input[type="tel"],
+.talent-compact-form select,
+.talent-compact-form textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 9px;
+    background: rgba(7, 13, 28, 0.88);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    color: #F8FAFC;
+    font-size: 13.5px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.22s ease;
+}
+
+.talent-compact-form input[type="text"],
+.talent-compact-form input[type="email"],
+.talent-compact-form input[type="tel"],
+.talent-compact-form select {
+    height: 42px;
+}
+
+.talent-compact-form textarea {
+    resize: vertical;
+    min-height: 76px;
+}
+
+.talent-compact-form input:focus,
+.talent-compact-form select:focus,
+.talent-compact-form textarea:focus {
+    border-color: #38BDF8;
+}
+
+/* ==========================================================
+   RESUME UPLOAD (PDF)
+========================================================== */
+
+.talent-upload-row {
+    width: 100%;
+}
+
+.talent-file-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.talent-upload-trigger {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    border: 1px dashed rgba(56, 189, 248, 0.35);
+    background: rgba(7, 13, 28, 0.72);
+    color: #CBD5E1;
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: border-color 0.22s ease, background 0.22s ease, color 0.22s ease;
+}
+
+.talent-upload-trigger:hover {
+    border-color: #38BDF8;
+    background: rgba(56, 189, 248, 0.08);
+    color: #F8FAFC;
+}
+
+.talent-upload-trigger svg {
+    color: #38BDF8;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.talent-upload-selected {
+    width: 100%;
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 9px;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    background: rgba(56, 189, 248, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.talent-upload-fileinfo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #E2E8F0;
+    font-size: 13px;
+    min-width: 0;
+}
+
+.talent-upload-fileinfo svg {
+    color: #38BDF8;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.talent-upload-fileinfo span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.talent-upload-clear {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    background: rgba(7, 13, 28, 0.7);
+    color: #94A3B8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.talent-upload-clear:hover {
+    color: #F8FAFC;
+    border-color: rgba(248, 113, 113, 0.5);
+}
+
+/* ==========================================================
+   SUBMIT BUTTON & FEEDBACK
+========================================================== */
+
+.talent-compact-submit {
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #06B6D4, #2563EB);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.talent-compact-submit:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.28);
+}
+
+.talent-compact-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.talent-status {
+    padding: 11px 13px;
+    border-radius: 9px;
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+.talent-status-text {
+    margin: 0;
+}
+
+.talent-status--success {
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: #6EE7B7;
+}
+
+.talent-status--info {
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.32);
+    color: #BAE6FD;
+}
+
+.talent-status--error {
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    color: #FCA5A5;
+}
+
+.talent-mailto-fallback {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    padding: 6px 12px;
+    border-radius: 7px;
+    background: rgba(37, 99, 235, 0.22);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #7DD3FC;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.talent-mailto-fallback:hover {
+    background: rgba(37, 99, 235, 0.35);
+    color: #FFFFFF;
+}
+
+@media (max-width: 600px) {
+    .talent-network--compact {
+        padding: 16px;
+    }
+
+    .talent-compact-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,693 @@
+/* ==========================================================
+   CRAFFIXWEB - SERVICE INQUIRY (ABOUT-INSPIRED REDESIGN)
+========================================================== */
+
+.service-inquiry {
+  position: relative;
+  width: 100%;
+  padding: 48px 0 54px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 45%, rgba(23, 37, 84, 0.55), transparent 72%),
+    linear-gradient(155deg, #030714 0%, #071029 52%, #040919 100%);
+}
+
+/* ==========================================================
+   AMBIENT BACKGROUND GLOWS
+========================================================== */
+
+.si-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.si-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(105px);
+  opacity: 0.4;
+}
+
+.si-glow--left {
+  width: 440px;
+  height: 440px;
+  top: -120px;
+  left: -140px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.28), transparent 72%);
+}
+
+.si-glow--right {
+  width: 480px;
+  height: 480px;
+  bottom: -140px;
+  right: -140px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.26), rgba(34, 211, 238, 0.14) 55%, transparent 74%);
+}
+
+.si-glow--bottom {
+  width: 560px;
+  height: 300px;
+  bottom: -160px;
+  left: 12%;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.18), transparent 72%);
+}
+
+.service-inquiry .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================
+   TOP CENTERED HEADER
+========================================================== */
+
+.si-top-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 32px;
+}
+
+.si-badge-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.si-badge {
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: rgba(12, 22, 52, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #e2e8f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.14);
+}
+
+.si-badge-line {
+  width: 48px;
+  height: 1px;
+}
+
+.si-badge-line--left {
+  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.65));
+}
+
+.si-badge-line--right {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.65), transparent);
+}
+
+.si-top-title {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.si-gradient-text {
+  background: linear-gradient(95deg, #22d3ee 0%, #3b82f6 52%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.si-top-desc {
+  margin: 0 auto;
+  max-width: 560px;
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.68;
+}
+
+/* ==========================================================
+   MAIN 3-COLUMN GRID
+========================================================== */
+
+.si-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 0.95fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: 28px;
+}
+
+/* ==========================================================
+   LEFT SECTION
+========================================================== */
+
+.si-left {
+  min-width: 0;
+}
+
+.si-left-title {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(1.75rem, 2.6vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.6px;
+}
+
+.si-left-divider {
+  width: 56px;
+  height: 3px;
+  margin-bottom: 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #22d3ee, #8b5cf6);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.45);
+}
+
+.si-left-desc {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+/* ==========================================================
+   CENTER SECTION: ILLUSTRATION & ACTIVE PILL
+========================================================== */
+
+.si-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.si-illustration {
+  position: relative;
+  width: 280px;
+  height: 240px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 24px;
+}
+
+.si-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.si-ring--cyan {
+  width: 196px;
+  height: 196px;
+  top: 22px;
+  left: 30px;
+  border: 1.5px solid rgba(34, 211, 238, 0.48);
+  box-shadow: 0 0 26px rgba(34, 211, 238, 0.22);
+}
+
+.si-ring--violet {
+  width: 184px;
+  height: 184px;
+  top: 32px;
+  right: 22px;
+  border: 1.5px solid rgba(168, 85, 247, 0.45);
+  box-shadow: 0 0 26px rgba(168, 85, 247, 0.2);
+}
+
+.si-floating-code {
+  position: absolute;
+  top: 12px;
+  right: 48px;
+  width: 106px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(15, 28, 66, 0.72);
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.5);
+  transform: perspective(400px) rotateX(8deg) rotateY(-8deg);
+}
+
+.si-floating-code span {
+  display: block;
+  height: 3.5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.65), rgba(168, 85, 247, 0.45));
+}
+
+.si-plant {
+  position: relative;
+  z-index: 2;
+  width: 54px;
+  height: 62px;
+  margin-right: -12px;
+  margin-bottom: 2px;
+}
+
+.si-plant svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.si-laptop {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.si-laptop-screen {
+  width: 162px;
+  height: 104px;
+  border-radius: 9px 9px 3px 3px;
+  padding: 7px 9px;
+  background: linear-gradient(155deg, #091638 0%, #050c20 100%);
+  border: 2px solid rgba(71, 85, 105, 0.7);
+  box-shadow:
+    0 0 28px rgba(34, 211, 238, 0.24),
+    inset 0 0 16px rgba(34, 211, 238, 0.1);
+  transform: perspective(500px) rotateY(-6deg) rotateX(4deg);
+  display: flex;
+  flex-direction: column;
+}
+
+.si-laptop-topbar {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.si-laptop-topbar span {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: rgba(148, 163, 184, 0.45);
+}
+
+.si-laptop-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.si-code-symbol {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 21px;
+  font-weight: 700;
+  color: #38bdf8;
+  text-shadow: 0 0 14px rgba(34, 211, 238, 0.75);
+}
+
+.si-code-lines {
+  width: 74%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.si-code-lines span {
+  display: block;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.55), rgba(168, 85, 247, 0.35));
+}
+
+.si-laptop-base {
+  width: 184px;
+  height: 9px;
+  margin-top: -1px;
+  border-radius: 2px 2px 9px 9px;
+  background: linear-gradient(90deg, #475569 0%, #94a3b8 50%, #475569 100%);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.75);
+}
+
+.si-platform {
+  position: absolute;
+  bottom: 12px;
+  width: 224px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.14), rgba(168, 85, 247, 0.08) 65%, transparent 100%);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.22);
+  z-index: 1;
+}
+
+/* Active Service Quick-Action Pill */
+.si-active-pill {
+  width: 100%;
+  max-width: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px 10px 14px;
+  border-radius: 14px;
+  background: rgba(11, 22, 52, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  backdrop-filter: blur(12px);
+}
+
+.si-active-pill-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.si-active-pill-title {
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.si-active-pill-meta {
+  color: #94a3b8;
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.si-discuss-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, #06b6d4, #6366f1);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.si-discuss-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+/* ==========================================================
+   RIGHT SECTION: CURVED TIMELINE & 6 SERVICE CARDS
+========================================================== */
+
+.si-right {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.si-timeline-svg {
+  flex-shrink: 0;
+  width: 48px;
+  height: auto;
+  margin-right: -4px;
+  pointer-events: none;
+}
+
+.si-cards-list {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.si-service-card {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(99, 102, 241, 0.22);
+  background: rgba(13, 24, 56, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.si-service-card:hover {
+  transform: translateX(4px);
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(18, 32, 72, 0.8);
+}
+
+.si-service-card.is-active {
+  border-color: rgba(34, 211, 238, 0.72);
+  background: linear-gradient(
+    95deg,
+    rgba(16, 36, 82, 0.88) 0%,
+    rgba(35, 28, 86, 0.82) 100%
+  );
+  box-shadow:
+    0 10px 28px rgba(34, 211, 238, 0.16),
+    0 0 18px rgba(168, 85, 247, 0.14);
+}
+
+.si-service-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, rgba(34, 211, 238, 0.22), rgba(79, 70, 229, 0.28));
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #38bdf8;
+  font-size: 16px;
+  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.si-service-card.is-active .si-service-icon {
+  background: linear-gradient(145deg, #22d3ee, #3b82f6 60%, #8b5cf6);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(34, 211, 238, 0.32);
+}
+
+.si-service-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.si-service-title {
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.si-service-desc {
+  color: #94a3b8;
+  font-size: 12.5px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.si-service-arrow {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  font-size: 11px;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.si-service-card:hover .si-service-arrow,
+.si-service-card.is-active .si-service-arrow {
+  transform: translateX(2px);
+  background: rgba(34, 211, 238, 0.18);
+  color: #38bdf8;
+}
+
+/* ==========================================================
+   BOTTOM: 3 COMPACT ACHIEVEMENT CARDS
+========================================================== */
+
+.si-achievements {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 680px;
+  margin: 28px auto 0;
+}
+
+.si-achievement-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(11, 22, 52, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.42);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.si-achievement-card--blue {
+  border-color: rgba(59, 130, 246, 0.34);
+}
+
+.si-achievement-card--violet {
+  border-color: rgba(168, 85, 247, 0.36);
+}
+
+.si-achievement-card:hover {
+  transform: translateY(-2px);
+}
+
+.si-achievement-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, rgba(34, 211, 238, 0.25), rgba(37, 99, 235, 0.25));
+  color: #38bdf8;
+  font-size: 17px;
+}
+
+.si-achievement-card--blue .si-achievement-icon {
+  background: linear-gradient(145deg, rgba(59, 130, 246, 0.28), rgba(79, 70, 229, 0.28));
+  color: #60a5fa;
+}
+
+.si-achievement-card--violet .si-achievement-icon {
+  background: linear-gradient(145deg, rgba(168, 85, 247, 0.28), rgba(99, 102, 241, 0.28));
+  color: #c084fc;
+}
+
+.si-achievement-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.si-achievement-value {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.si-achievement-label {
+  color: #94a3b8;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+/* ==========================================================
+   RESPONSIVE: SMALL DESKTOP (<= 1100PX)
+========================================================== */
+
+@media (max-width: 1100px) {
+  .si-main-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+    gap: 28px;
+  }
+
+  .si-center {
+    display: none;
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE: TABLET (<= 920PX)
+========================================================== */
+
+@media (max-width: 920px) {
+  .service-inquiry {
+    padding: 60px 0 68px;
+  }
+
+  .si-main-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .si-left {
+    max-width: 620px;
+  }
+
+  .si-timeline-svg {
+    display: none;
+  }
+
+  .si-achievements {
+    max-width: 100%;
+    margin-top: 32px;
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE: MOBILE (<= 600PX)
+========================================================== */
+
+@media (max-width: 600px) {
+  .service-inquiry {
+    padding: 52px 0 58px;
+  }
+
+  .si-top-header {
+    margin-bottom: 34px;
+  }
+
+  .si-badge-line {
+    width: 28px;
+  }
+
+  .si-service-card {
+    padding: 11px 12px;
+    gap: 12px;
+  }
+
+  .si-service-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .si-achievements {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

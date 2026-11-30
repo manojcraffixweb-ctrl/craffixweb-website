@@ -1,0 +1,796 @@
+/* ==========================================================
+   CRAFFIXWEB - SERVICE DETAIL
+========================================================== */
+
+.service-detail{
+    position:relative;
+
+    width:100%;
+
+    padding:80px 0;
+
+    overflow:hidden;
+}
+
+
+/* ==========================================================
+   MAIN LAYOUT
+   FLEXBOX - NO CSS GRID
+========================================================== */
+
+.service-detail-grid{
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:55px;
+}
+
+
+/* ==========================================================
+   REVERSE LAYOUT
+========================================================== */
+
+.service-detail-grid.reverse{
+    flex-direction:row-reverse;
+}
+
+
+/* ==========================================================
+   IMAGE SIDE
+========================================================== */
+
+.service-image{
+    width:50%;
+
+    min-width:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+
+.service-image img{
+    width:100%;
+
+    max-width:520px;
+
+    height:auto;
+
+    display:block;
+
+    border-radius:20px;
+
+    object-fit:cover;
+
+    box-shadow:
+        0 20px 50px
+        rgba(0,0,0,.18);
+}
+
+
+/* ==========================================================
+   CONTENT SIDE
+========================================================== */
+
+.service-content{
+    width:50%;
+
+    min-width:0;
+}
+
+
+/* ==========================================================
+   TAG
+========================================================== */
+
+.service-content > span:first-child{
+    display:inline-block;
+
+    color:var(--primary);
+
+    font-size:13px;
+
+    line-height:1.4;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+}
+
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.service-content h2{
+    max-width:600px;
+
+    margin:
+        14px
+        0
+        18px;
+
+    font-size:36px;
+
+    line-height:1.2;
+
+    overflow-wrap:break-word;
+}
+
+
+/* ==========================================================
+   DESCRIPTION
+========================================================== */
+
+.service-content > p{
+    max-width:560px;
+
+    margin:
+        0
+        0
+        26px;
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    overflow-wrap:break-word;
+}
+
+
+/* ==========================================================
+   FEATURE LIST
+   FLEXBOX - NO GRID
+========================================================== */
+
+.feature-list{
+    width:100%;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    align-items:flex-start;
+
+    gap:14px 18px;
+
+    margin-bottom:26px;
+}
+
+
+/* ==========================================================
+   FEATURE ITEM
+========================================================== */
+
+.feature-item{
+    width:
+        calc(50% - 9px);
+
+    min-width:0;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    font-size:15px;
+
+    line-height:1.5;
+}
+
+
+.feature-item svg{
+    width:16px;
+    height:16px;
+
+    flex:0 0 16px;
+
+    margin-top:3px;
+
+    color:var(--primary);
+}
+
+
+.feature-item span{
+    min-width:0;
+
+    overflow-wrap:break-word;
+}
+
+
+/* ==========================================================
+   TECHNOLOGY LIST
+========================================================== */
+
+.technology-list{
+    width:100%;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    align-items:center;
+
+    gap:9px;
+}
+
+
+/* ==========================================================
+   TECHNOLOGY BADGE
+========================================================== */
+
+.technology-list span{
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+        8px
+        14px;
+
+    border-radius:999px;
+
+    background:
+        rgba(255,255,255,.04);
+
+    border:
+        1px solid var(--border);
+
+    font-size:13px;
+
+    line-height:1.3;
+
+    white-space:nowrap;
+
+    transition:
+        border-color .3s ease,
+        background .3s ease,
+        transform .3s ease;
+}
+
+
+.technology-list span:hover{
+    transform:translateY(-2px);
+
+    border-color:
+        rgba(59,130,246,.45);
+
+    background:
+        rgba(59,130,246,.08);
+}
+
+
+/* ==========================================================
+   SMALL DESKTOP
+========================================================== */
+
+@media(max-width:1100px){
+
+    .service-detail{
+        padding:70px 0;
+    }
+
+
+    .service-detail-grid{
+        gap:40px;
+    }
+
+
+    .service-content h2{
+        font-size:32px;
+    }
+
+
+    .service-content > p{
+        font-size:15px;
+    }
+
+
+    .feature-item{
+        font-size:14px;
+    }
+
+}
+
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media(max-width:900px){
+
+    .service-detail{
+        padding:65px 0;
+    }
+
+
+    /*
+       Every service becomes:
+
+       IMAGE
+       CONTENT
+
+       Reverse is removed on tablet/mobile.
+    */
+
+    .service-detail-grid,
+    .service-detail-grid.reverse{
+        max-width:720px;
+
+        margin:0 auto;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:36px;
+    }
+
+
+    .service-image,
+    .service-content{
+        width:100%;
+    }
+
+
+    /* ==========================
+       IMAGE
+    ========================== */
+
+    .service-image img{
+        max-width:600px;
+    }
+
+
+    /* ==========================
+       CONTENT
+    ========================== */
+
+    .service-content{
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        text-align:center;
+    }
+
+
+    .service-content h2{
+        max-width:650px;
+
+        font-size:30px;
+    }
+
+
+    .service-content > p{
+        max-width:620px;
+
+        margin:
+            0
+            auto
+            25px;
+    }
+
+
+    /* ==========================
+       FEATURES
+    ========================== */
+
+    .feature-list{
+        max-width:620px;
+
+        justify-content:center;
+    }
+
+
+    .feature-item{
+        text-align:left;
+    }
+
+
+    /* ==========================
+       TECHNOLOGIES
+    ========================== */
+
+    .technology-list{
+        max-width:620px;
+
+        justify-content:center;
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media(max-width:600px){
+
+    .service-detail{
+        padding:50px 0;
+    }
+
+
+    /* ==========================
+       LAYOUT
+    ========================== */
+
+    .service-detail-grid,
+    .service-detail-grid.reverse{
+        width:100%;
+
+        gap:26px;
+    }
+
+
+    /* ==========================
+       IMAGE
+    ========================== */
+
+    .service-image img{
+        width:100%;
+
+        max-width:100%;
+
+        border-radius:16px;
+
+        box-shadow:
+            0 14px 35px
+            rgba(0,0,0,.15);
+    }
+
+
+    /* ==========================
+       TAG
+    ========================== */
+
+    .service-content > span:first-child{
+        font-size:10px;
+
+        letter-spacing:1.5px;
+    }
+
+
+    /* ==========================
+       TITLE
+    ========================== */
+
+    .service-content h2{
+        margin:
+            11px
+            0
+            14px;
+
+        font-size:25px;
+
+        line-height:1.22;
+    }
+
+
+    /* ==========================
+       DESCRIPTION
+    ========================== */
+
+    .service-content > p{
+        margin-bottom:21px;
+
+        font-size:13px;
+
+        line-height:1.65;
+    }
+
+
+    /* ==========================
+       FEATURES
+    ========================== */
+
+    .feature-list{
+        flex-direction:column;
+
+        flex-wrap:nowrap;
+
+        align-items:stretch;
+
+        gap:10px;
+
+        margin-bottom:22px;
+    }
+
+
+    .feature-item{
+        width:100%;
+
+        gap:9px;
+
+        font-size:12.5px;
+
+        line-height:1.5;
+
+        text-align:left;
+    }
+
+
+    .feature-item svg{
+        width:14px;
+        height:14px;
+
+        flex-basis:14px;
+
+        margin-top:2px;
+    }
+
+
+    /* ==========================
+       TECHNOLOGIES
+    ========================== */
+
+    .technology-list{
+        gap:7px;
+
+        justify-content:center;
+    }
+
+
+    .technology-list span{
+        padding:
+            7px
+            11px;
+
+        font-size:11px;
+    }
+
+
+    .technology-list span:hover{
+        transform:none;
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   360px - 430px
+========================================================== */
+
+@media(max-width:430px){
+
+    .service-detail{
+        padding:44px 0;
+    }
+
+
+    .service-detail-grid,
+    .service-detail-grid.reverse{
+        gap:22px;
+    }
+
+
+    /* ==========================
+       IMAGE
+    ========================== */
+
+    .service-image img{
+        border-radius:14px;
+    }
+
+
+    /* ==========================
+       TAG
+    ========================== */
+
+    .service-content > span:first-child{
+        font-size:9px;
+
+        letter-spacing:1.3px;
+    }
+
+
+    /* ==========================
+       TITLE
+    ========================== */
+
+    .service-content h2{
+        margin:
+            10px
+            0
+            12px;
+
+        font-size:22px;
+
+        line-height:1.23;
+    }
+
+
+    /* ==========================
+       DESCRIPTION
+    ========================== */
+
+    .service-content > p{
+        margin-bottom:19px;
+
+        font-size:12.5px;
+
+        line-height:1.6;
+    }
+
+
+    /* ==========================
+       FEATURES
+    ========================== */
+
+    .feature-list{
+        gap:9px;
+
+        margin-bottom:19px;
+    }
+
+
+    .feature-item{
+        gap:8px;
+
+        font-size:12px;
+    }
+
+
+    .feature-item svg{
+        width:13px;
+        height:13px;
+
+        flex-basis:13px;
+    }
+
+
+    /* ==========================
+       TECHNOLOGIES
+    ========================== */
+
+    .technology-list{
+        gap:6px;
+    }
+
+
+    .technology-list span{
+        padding:
+            6px
+            10px;
+
+        font-size:10.5px;
+    }
+
+}
+
+
+/* ==========================================================
+   VERY SMALL MOBILE
+   320px - 360px
+========================================================== */
+
+@media(max-width:360px){
+
+    .service-detail{
+        padding:40px 0;
+    }
+
+
+    .service-detail-grid,
+    .service-detail-grid.reverse{
+        gap:20px;
+    }
+
+
+    /* ==========================
+       IMAGE
+    ========================== */
+
+    .service-image img{
+        border-radius:13px;
+    }
+
+
+    /* ==========================
+       TAG
+    ========================== */
+
+    .service-content > span:first-child{
+        font-size:8.5px;
+
+        letter-spacing:1.1px;
+    }
+
+
+    /* ==========================
+       TITLE
+    ========================== */
+
+    .service-content h2{
+        font-size:20px;
+    }
+
+
+    /* ==========================
+       DESCRIPTION
+    ========================== */
+
+    .service-content > p{
+        margin-bottom:17px;
+
+        font-size:12px;
+
+        line-height:1.58;
+    }
+
+
+    /* ==========================
+       FEATURES
+    ========================== */
+
+    .feature-list{
+        margin-bottom:17px;
+    }
+
+
+    .feature-item{
+        font-size:11.5px;
+    }
+
+
+    /* ==========================
+       TECHNOLOGIES
+    ========================== */
+
+    .technology-list span{
+        padding:
+            6px
+            9px;
+
+        font-size:10px;
+    }
+
+}
+
+
+/* ==========================================================
+   TOUCH DEVICES
+========================================================== */
+
+@media(hover:none){
+
+    .technology-list span:hover{
+        transform:none;
+
+        background:
+            rgba(255,255,255,.04);
+
+        border-color:var(--border);
+    }
+
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    .technology-list span{
+        transition:none;
+    }
+
+}

@@ -1,0 +1,670 @@
+/* ==========================================================
+   CRAFFIXWEB - WHO WE ARE
+========================================================== */
+
+.who-section {
+    position: relative;
+    width: 100%;
+    padding: 84px 0 92px;
+    overflow: hidden;
+    background: #050914;
+}
+
+
+/* ==========================================================
+   BACKGROUND WAVES & GLOWS
+========================================================== */
+
+.who-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.who-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(130px);
+}
+
+.who-glow-tl {
+    width: 420px;
+    height: 420px;
+    left: -140px;
+    top: -100px;
+    background: rgba(56, 189, 248, 0.16);
+}
+
+.who-glow-br {
+    width: 440px;
+    height: 440px;
+    right: -140px;
+    bottom: -100px;
+    background: rgba(139, 92, 246, 0.14);
+}
+
+.who-bottom-wave {
+    position: absolute;
+    left: -4%;
+    right: -4%;
+    bottom: 0;
+    width: 108%;
+    height: 130px;
+    animation: whoWaveFloat 10s ease-in-out infinite alternate;
+}
+
+@keyframes whoWaveFloat {
+    0% {
+        transform: translateX(-1%);
+    }
+    100% {
+        transform: translateX(1%);
+    }
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.who-header {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.who-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: #7DD3FC;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 2.6px;
+    text-transform: uppercase;
+}
+
+.who-eyebrow-line {
+    width: 44px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #38BDF8, transparent);
+}
+
+.who-header h2 {
+    margin: 14px 0 14px;
+    color: #FFFFFF;
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.who-title-gradient {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(90deg, #38BDF8, #3B82F6, #A855F7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.who-title-swoosh {
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 12px;
+    pointer-events: none;
+}
+
+.who-header p {
+    margin: 0;
+    color: #B6C4D6;
+    font-size: 15.5px;
+    line-height: 1.65;
+}
+
+
+/* ==========================================================
+   THREE VISUAL ZONES
+========================================================== */
+
+.who-zones {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(240px, 0.72fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: 28px;
+}
+
+
+/* ==========================================================
+   LEFT ZONE
+========================================================== */
+
+.who-left {
+    min-width: 0;
+}
+
+.who-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.14);
+    color: #7DD3FC;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.who-left h3 {
+    margin: 18px 0 18px;
+    color: #FFFFFF;
+    font-size: clamp(2rem, 3.2vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.9px;
+}
+
+.who-left h3 span {
+    display: block;
+    background: linear-gradient(90deg, #38BDF8, #3B82F6, #A855F7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.who-left p {
+    margin: 0 0 16px;
+    color: #CBD5E1;
+    font-size: 15px;
+    line-height: 1.72;
+}
+
+.who-left p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   CENTER ZONE - 3D CW EMBLEM & ORBITAL RINGS
+========================================================== */
+
+.who-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.cw-stage {
+    position: relative;
+    width: 240px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cw-orbit-ring {
+    position: absolute;
+    left: 50%;
+    top: 44%;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.cw-orbit-ring-1 {
+    width: 210px;
+    height: 82px;
+    margin-left: -105px;
+    margin-top: -41px;
+    border: 1.5px solid rgba(56, 189, 248, 0.55);
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
+    transform: rotate(-22deg);
+    animation: cwRingSpin1 10s linear infinite;
+}
+
+.cw-orbit-ring-2 {
+    width: 224px;
+    height: 90px;
+    margin-left: -112px;
+    margin-top: -45px;
+    border: 1px solid rgba(168, 85, 247, 0.45);
+    transform: rotate(24deg);
+    animation: cwRingSpin2 14s linear infinite reverse;
+}
+
+@keyframes cwRingSpin1 {
+    0% {
+        transform: rotate(-22deg) scale(1);
+    }
+    50% {
+        transform: rotate(158deg) scale(1.03);
+    }
+    100% {
+        transform: rotate(338deg) scale(1);
+    }
+}
+
+@keyframes cwRingSpin2 {
+    0% {
+        transform: rotate(24deg);
+    }
+    100% {
+        transform: rotate(384deg);
+    }
+}
+
+.cw-cube-float {
+    position: relative;
+    z-index: 4;
+    animation: cwCubeFloat 4.5s ease-in-out infinite;
+}
+
+@keyframes cwCubeFloat {
+    0%,
+    100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+    50% {
+        transform: translateY(-10px) rotate(3deg);
+    }
+}
+
+.cw-cube {
+    width: 126px;
+    height: 126px;
+    border-radius: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        145deg,
+        rgba(37, 99, 235, 0.45),
+        rgba(15, 23, 42, 0.92) 55%,
+        rgba(139, 92, 246, 0.35)
+    );
+    border: 2px solid rgba(96, 165, 250, 0.65);
+    box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.55),
+        0 0 32px rgba(56, 189, 248, 0.32),
+        inset 0 2px 12px rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.cw-letter-c {
+    font-size: 56px;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1;
+    margin-right: -6px;
+}
+
+.cw-letter-w {
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #38BDF8, #60A5FA);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cw-pedestal {
+    position: relative;
+    margin-top: 28px;
+    width: 168px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cw-pedestal-ring {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.cw-pedestal-ring-outer {
+    width: 168px;
+    height: 34px;
+    border: 2px solid rgba(56, 189, 248, 0.5);
+    background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.35), transparent 72%);
+    box-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
+}
+
+.cw-pedestal-ring-inner {
+    width: 104px;
+    height: 20px;
+    border: 1.5px solid rgba(168, 85, 247, 0.65);
+    background: rgba(56, 189, 248, 0.2);
+}
+
+
+/* ==========================================================
+   RIGHT ZONE - CORE VALUES WITH CURVED PATH
+========================================================== */
+
+.who-right {
+    min-width: 0;
+}
+
+.who-values-badge-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.who-values-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 18px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    box-shadow: 0 0 18px rgba(139, 92, 246, 0.16);
+    color: #E2E8F0;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.who-values-track-wrap {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+}
+
+.who-arc-svg {
+    position: absolute;
+    left: -18px;
+    top: 8px;
+    bottom: 8px;
+    width: 68px;
+    height: calc(100% - 16px);
+    pointer-events: none;
+    z-index: 3;
+}
+
+.who-values-list {
+    width: 100%;
+    padding-left: 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.who-value-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 15px 18px;
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        rgba(17, 25, 48, 0.85),
+        rgba(10, 16, 32, 0.92)
+    );
+    border: 1px solid color-mix(in srgb, var(--val-accent) 30%, rgba(255, 255, 255, 0.08));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.who-value-card:hover {
+    transform: translateX(4px);
+    border-color: color-mix(in srgb, var(--val-accent) 70%, #FFFFFF);
+    box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.36),
+        0 0 20px var(--val-soft);
+}
+
+.who-value-icon {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--val-soft), rgba(15, 23, 42, 0.85));
+    border: 1px solid color-mix(in srgb, var(--val-accent) 45%, transparent);
+    box-shadow: 0 0 18px var(--val-soft);
+    color: var(--val-accent);
+    font-size: 20px;
+}
+
+.who-value-content {
+    min-width: 0;
+}
+
+.who-value-content h4 {
+    margin: 0 0 4px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.who-value-content p {
+    margin: 0;
+    color: #CBD5E1;
+    font-size: 13px;
+    line-height: 1.48;
+}
+
+
+/* ==========================================================
+   BOTTOM STATISTICS CARDS
+========================================================== */
+
+.who-stats-row {
+    position: relative;
+    z-index: 2;
+    margin-top: 34px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 780px;
+}
+
+.who-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.86),
+        rgba(12, 20, 42, 0.92)
+    );
+    border: 1px solid color-mix(in srgb, var(--stat-accent) 42%, rgba(255, 255, 255, 0.08));
+    box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.28),
+        0 0 18px var(--stat-soft);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.who-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--stat-accent);
+}
+
+.who-stat-icon {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--stat-soft);
+    border: 1px solid color-mix(in srgb, var(--stat-accent) 35%, transparent);
+    color: var(--stat-accent);
+    font-size: 18px;
+}
+
+.who-stat-info h3 {
+    margin: 0 0 2px;
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.who-stat-info span {
+    color: #CBD5E1;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* ==========================================================
+   RESPONSIVE - TABLET
+========================================================== */
+
+@media (max-width: 1100px) {
+    .who-section {
+        padding: 70px 0 76px;
+    }
+
+    .who-zones {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .who-left {
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto;
+    }
+
+    .who-right {
+        max-width: 620px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .who-stats-row {
+        max-width: 720px;
+        margin: 34px auto 0;
+    }
+}
+
+
+/* ==========================================================
+   RESPONSIVE - MOBILE
+========================================================== */
+
+@media (max-width: 640px) {
+    .who-section {
+        padding: 56px 0 64px;
+    }
+
+    .who-header {
+        margin-bottom: 34px;
+    }
+
+    .who-eyebrow-line {
+        width: 24px;
+    }
+
+    .who-left h3 {
+        font-size: 1.85rem;
+    }
+
+    .who-left p {
+        font-size: 14px;
+    }
+
+    .cw-stage {
+        width: 210px;
+        height: 230px;
+    }
+
+    .cw-cube {
+        width: 108px;
+        height: 108px;
+        border-radius: 22px;
+    }
+
+    .cw-letter-c {
+        font-size: 46px;
+    }
+
+    .cw-letter-w {
+        font-size: 38px;
+    }
+
+    .who-arc-svg {
+        display: none;
+    }
+
+    .who-values-list {
+        padding-left: 0;
+        gap: 12px;
+    }
+
+    .who-value-card {
+        padding: 14px 15px;
+    }
+
+    .who-value-icon {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+        font-size: 18px;
+    }
+
+    .who-value-card:hover {
+        transform: none;
+    }
+
+    .who-stats-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .who-stat-card:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .who-bottom-wave,
+    .cw-orbit-ring-1,
+    .cw-orbit-ring-2,
+    .cw-cube-float {
+        animation: none;
+    }
+
+    .who-value-card,
+    .who-stat-card {
+        transition: none;
+    }
+}

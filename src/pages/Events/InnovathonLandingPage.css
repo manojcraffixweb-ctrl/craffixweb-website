@@ -1,0 +1,892 @@
+/* ==========================================================
+   INNOVATHON 2026 PREMIUM LANDING PAGE
+   Palette:
+     Navy: #050D20
+     Deep Blue: #0B1B38
+     Electric Blue: #2563EB
+     Cyan: #00D9FF
+     White: #FFFFFF
+     Trophy Gold: #F5B52E
+========================================================== */
+
+.innovathon-page {
+  background: #050D20;
+  color: #FFFFFF;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.inno-container {
+  width: min(92%, 1240px);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================
+   1. HERO SECTION
+========================================================== */
+
+.inno-hero {
+  position: relative;
+  padding: 112px 0 76px;
+  background: radial-gradient(circle at 75% 42%, rgba(0, 217, 255, 0.14) 0%, transparent 52%),
+    radial-gradient(circle at 20% 25%, rgba(37, 99, 235, 0.18) 0%, transparent 55%),
+    linear-gradient(180deg, #050D20 0%, #0B1B38 100%);
+  border-bottom: 1px solid rgba(0, 217, 255, 0.14);
+  overflow: hidden;
+}
+
+.inno-hero-lighting {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(37, 99, 235, 0.12), transparent 65%);
+  pointer-events: none;
+}
+
+.inno-hero-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.inno-breadcrumb {
+  margin-bottom: 18px;
+}
+
+.inno-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #93C5FD;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.inno-back-link:hover {
+  color: #00D9FF;
+}
+
+/* Top Institutional Branding Bar */
+.inno-branding-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 20px;
+  margin-bottom: 42px;
+  border-radius: 16px;
+  background: rgba(11, 27, 56, 0.65);
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  backdrop-filter: blur(12px);
+}
+
+.inno-brand-left,
+.inno-brand-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.inno-brand-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.inno-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.inno-brand-text.align-right {
+  text-align: right;
+}
+
+.brand-role {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #00D9FF;
+  text-transform: uppercase;
+}
+
+.inno-brand-text strong {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+/* Hero Two-Column Layout */
+.inno-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.inno-hero-left {
+  animation: innoFadeUp 0.7s ease both;
+}
+
+.inno-subtitle-pill {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(0, 217, 255, 0.1);
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  color: #00D9FF;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin-bottom: 18px;
+}
+
+.inno-main-title {
+  font-size: clamp(2.6rem, 4.6vw, 4.2rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin: 0 0 14px;
+  text-shadow: 0 8px 30px rgba(0, 217, 255, 0.15);
+}
+
+.inno-tagline {
+  font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+  font-weight: 700;
+  background: linear-gradient(90deg, #00D9FF 0%, #60A5FA 55%, #F5B52E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 16px;
+}
+
+.inno-organiser {
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #CBD5E1;
+  margin: 0 0 14px;
+}
+
+.inno-organiser strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.inno-hero-desc {
+  font-size: 1.04rem;
+  line-height: 1.7;
+  color: #94A3B8;
+  max-width: 600px;
+  margin: 0 0 30px;
+}
+
+.inno-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.inno-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563EB 0%, #00D9FF 100%);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.36);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.inno-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px rgba(0, 217, 255, 0.4);
+}
+
+.inno-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 26px;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  background: rgba(11, 27, 56, 0.7);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+}
+
+.inno-btn-secondary:hover {
+  border-color: #00D9FF;
+  background: rgba(0, 217, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================
+   HERO RIGHT – TROPHY & DIGITAL VISUALS
+========================================================== */
+
+.inno-hero-right {
+  display: flex;
+  justify-content: center;
+}
+
+.inno-visual-stage {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inno-glow-backdrop {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(0, 217, 255, 0.24) 0%,
+    rgba(37, 99, 235, 0.16) 48%,
+    transparent 74%
+  );
+  filter: blur(26px);
+  animation: innoGlowPulse 4.5s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.inno-orbit-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.inno-orbit-ring.ring-outer {
+  width: 330px;
+  height: 330px;
+  border: 1px dashed rgba(0, 217, 255, 0.28);
+  animation: innoSpinSlow 36s linear infinite;
+}
+
+.inno-orbit-ring.ring-inner {
+  width: 245px;
+  height: 245px;
+  border: 1px solid rgba(37, 99, 235, 0.3);
+}
+
+.inno-trophy-svg {
+  position: relative;
+  z-index: 3;
+  width: 255px;
+  height: 255px;
+  filter: drop-shadow(0 22px 38px rgba(2, 6, 23, 0.72));
+  animation: innoTrophyFloat 4.5s ease-in-out infinite;
+}
+
+.inno-float-panel {
+  position: absolute;
+  z-index: 4;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: rgba(11, 27, 56, 0.88);
+  border: 1px solid rgba(0, 217, 255, 0.28);
+  box-shadow: 0 14px 30px rgba(2, 6, 23, 0.55);
+  backdrop-filter: blur(10px);
+}
+
+.inno-float-panel.panel-laptop {
+  left: 0;
+  bottom: 34px;
+  width: 142px;
+  animation: innoTrophyFloat 5.2s ease-in-out infinite reverse;
+}
+
+.inno-float-panel.panel-ai {
+  right: 0;
+  top: 38px;
+  width: 142px;
+  animation: innoTrophyFloat 4.8s ease-in-out infinite;
+}
+
+.panel-mini-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #E2E8F0;
+  margin-bottom: 8px;
+}
+
+.panel-ico {
+  color: #00D9FF;
+  font-size: 0.9rem;
+}
+
+.panel-code-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.panel-code-lines span {
+  display: block;
+  height: 4px;
+  border-radius: 999px;
+}
+
+.panel-code-lines .code-l1 {
+  width: 88%;
+  background: #00D9FF;
+}
+
+.panel-code-lines .code-l2 {
+  width: 65%;
+  background: #2563EB;
+}
+
+.panel-code-lines .code-l3 {
+  width: 78%;
+  background: #F5B52E;
+}
+
+.panel-ai-net {
+  width: 100%;
+  height: 26px;
+}
+
+.inno-particle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: innoTrophyFloat 4s ease-in-out infinite;
+}
+
+.inno-particle.p1 {
+  width: 6px;
+  height: 6px;
+  top: 28px;
+  left: 72px;
+  background: #00D9FF;
+  opacity: 0.7;
+}
+
+.inno-particle.p2 {
+  width: 5px;
+  height: 5px;
+  bottom: 48px;
+  right: 44px;
+  background: #F5B52E;
+  opacity: 0.75;
+  animation-delay: 0.8s;
+}
+
+.inno-particle.p3 {
+  width: 4px;
+  height: 4px;
+  top: 96px;
+  left: 24px;
+  background: #38BDF8;
+  opacity: 0.65;
+  animation-delay: 1.4s;
+}
+
+.inno-particle.p4 {
+  width: 5px;
+  height: 5px;
+  bottom: 92px;
+  right: 22px;
+  background: #2563EB;
+  opacity: 0.75;
+  animation-delay: 1.9s;
+}
+
+/* ==========================================================
+   2. FEATURE HIGHLIGHTS STRIP
+========================================================== */
+
+.inno-features-strip {
+  background: #0B1B38;
+  border-bottom: 1px solid rgba(37, 99, 235, 0.22);
+  padding: 26px 0;
+}
+
+.inno-features-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.inno-feature-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(5, 13, 32, 0.55);
+  border: 1px solid rgba(0, 217, 255, 0.18);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #F8FAFC;
+}
+
+.inno-feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00D9FF;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================
+   SHARED SECTION HEADERS & 3. ABOUT SECTION
+========================================================== */
+
+.inno-section-eyebrow {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #00D9FF;
+  margin-bottom: 10px;
+}
+
+.inno-section-heading {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.inno-section-desc {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #94A3B8;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.inno-section-header {
+  text-align: center;
+  margin-bottom: 46px;
+}
+
+.inno-about-section {
+  padding: 80px 0;
+  background: #050D20;
+}
+
+.inno-about-card {
+  padding: 40px;
+  border-radius: 22px;
+  background: linear-gradient(160deg, rgba(11, 27, 56, 0.82) 0%, rgba(5, 13, 32, 0.94) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  box-shadow: 0 20px 50px rgba(2, 6, 23, 0.45);
+}
+
+.inno-about-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 16px;
+}
+
+.inno-about-columns p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: #CBD5E1;
+  margin: 0;
+}
+
+/* ==========================================================
+   4. FOUR CHALLENGE STREAMS
+========================================================== */
+
+.inno-challenges-section {
+  padding: 80px 0;
+  background: linear-gradient(180deg, #050D20 0%, #0B1B38 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.inno-streams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.inno-stream-card {
+  border-radius: 20px;
+  background: rgba(5, 13, 32, 0.86);
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.4);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.inno-stream-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 217, 255, 0.45);
+  box-shadow: 0 20px 46px rgba(0, 217, 255, 0.12);
+}
+
+.inno-stream-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 24px;
+  background: rgba(11, 27, 56, 0.65);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+  text-align: left;
+  cursor: pointer;
+}
+
+.inno-stream-icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.25), rgba(0, 217, 255, 0.18));
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  color: #00D9FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.inno-stream-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.inno-stream-top-tags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.stream-num {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  color: #00D9FF;
+}
+
+.stream-count {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.22);
+  border: 1px solid rgba(37, 99, 235, 0.4);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #93C5FD;
+}
+
+.inno-stream-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.inno-stream-chevron {
+  font-size: 1.25rem;
+  color: #94A3B8;
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+.inno-stream-chevron.open {
+  transform: rotate(180deg);
+  color: #00D9FF;
+}
+
+.inno-track-list {
+  list-style: none;
+  margin: 0;
+  padding: 18px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inno-track-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(11, 27, 56, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.track-index {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #00D9FF;
+  background: rgba(0, 217, 255, 0.1);
+  border-radius: 6px;
+  padding: 3px 7px;
+  flex-shrink: 0;
+}
+
+.track-text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #E2E8F0;
+}
+
+/* ==========================================================
+   5. HACKATHON PROCESS
+========================================================== */
+
+.inno-process-section {
+  padding: 80px 0;
+  background: #050D20;
+}
+
+.inno-process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.inno-process-card {
+  padding: 24px 20px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(11, 27, 56, 0.72) 0%, rgba(5, 13, 32, 0.92) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.process-step-num {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #00D9FF;
+}
+
+.inno-process-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.inno-process-card p {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #94A3B8;
+  margin: 0;
+}
+
+/* ==========================================================
+   6. REGISTRATION SECTION
+========================================================== */
+
+.inno-register-section {
+  padding: 76px 0 110px;
+  background: linear-gradient(180deg, #0B1B38 0%, #050D20 100%);
+  border-top: 1px solid rgba(0, 217, 255, 0.14);
+}
+
+.inno-register-banner {
+  text-align: center;
+  padding: 40px 28px;
+  border-radius: 22px;
+  background: radial-gradient(circle at 50% 0%, rgba(0, 217, 255, 0.14), transparent 65%),
+    rgba(5, 13, 32, 0.82);
+  border: 1px solid rgba(0, 217, 255, 0.25);
+  margin-bottom: 34px;
+}
+
+.inno-register-banner .inno-section-desc {
+  margin-bottom: 24px;
+}
+
+/* ==========================================================
+   KEYFRAMES & REDUCED MOTION
+========================================================== */
+
+@keyframes innoFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes innoTrophyFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes innoGlowPulse {
+  0% {
+    opacity: 0.72;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes innoSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 1080px) {
+  .inno-features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .inno-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .inno-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .inno-hero-left {
+    text-align: center;
+  }
+
+  .inno-hero-desc {
+    margin: 0 auto 28px;
+  }
+
+  .inno-hero-actions {
+    justify-content: center;
+  }
+
+  .inno-about-columns,
+  .inno-streams-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .inno-branding-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 16px;
+  }
+
+  .inno-brand-text.align-right {
+    text-align: left;
+  }
+
+  .inno-features-grid,
+  .inno-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inno-about-card {
+    padding: 26px 20px;
+  }
+
+  .inno-hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .inno-btn-primary,
+  .inno-btn-secondary {
+    width: 100%;
+  }
+
+  .inno-visual-stage {
+    height: 320px;
+  }
+
+  .inno-trophy-svg {
+    width: 210px;
+    height: 210px;
+  }
+
+  .inno-orbit-ring.ring-outer {
+    width: 265px;
+    height: 265px;
+  }
+
+  .inno-orbit-ring.ring-inner {
+    width: 200px;
+    height: 200px;
+  }
+
+  .inno-float-panel.panel-laptop,
+  .inno-float-panel.panel-ai {
+    width: 118px;
+    padding: 8px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inno-hero-left,
+  .inno-trophy-svg,
+  .inno-glow-backdrop,
+  .inno-orbit-ring.ring-outer,
+  .inno-float-panel,
+  .inno-particle {
+    animation: none !important;
+  }
+}

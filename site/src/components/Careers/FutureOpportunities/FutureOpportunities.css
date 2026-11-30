@@ -1,0 +1,228 @@
+/* ==========================================================
+   CRAFFIXWEB - FUTURE OPPORTUNITIES (MINIMAL SECTION)
+========================================================== */
+
+.future-opportunities {
+    position: relative;
+    width: 100%;
+    padding: 48px 0 48px;
+    overflow: hidden;
+    background: #060D1D;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.fo-ambient-glow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 20% 25%, rgba(34, 211, 238, 0.09), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(139, 92, 246, 0.08), transparent 45%);
+}
+
+.fo-container {
+    position: relative;
+    z-index: 2;
+    width: min(1040px, 92%);
+    margin: 0 auto;
+}
+
+/* ==========================================================
+   CENTERED HEADER
+========================================================== */
+
+.fo-header {
+    max-width: 680px;
+    margin: 0 auto 26px;
+    text-align: center;
+}
+
+.fo-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(6, 182, 212, 0.1);
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    color: #38BDF8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+}
+
+.fo-header h2 {
+    margin: 12px 0 10px;
+    color: #FFFFFF;
+    font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.6px;
+}
+
+.fo-header p {
+    margin: 0;
+    color: #94A3B8;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* ==========================================================
+   COMPACT INFORMATION CARD
+========================================================== */
+
+.fo-card {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: center;
+    gap: 28px;
+    padding: 24px 28px;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 25, 48, 0.86),
+        rgba(9, 15, 32, 0.94)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.fo-illustration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 14px;
+    background: rgba(7, 13, 28, 0.7);
+    border: 1px solid rgba(56, 189, 248, 0.14);
+}
+
+.fo-illustration-svg {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    display: block;
+}
+
+.fo-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.fo-info-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+    border-radius: 999px;
+    background: rgba(139, 92, 246, 0.14);
+    border: 1px solid rgba(139, 92, 246, 0.32);
+    color: #C4B5FD;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.fo-info h3 {
+    margin: 0 0 6px;
+    color: #F8FAFC;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.fo-info-text {
+    margin: 0 0 16px;
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.fo-meta-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.fo-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 14px;
+    border-radius: 11px;
+    background: rgba(7, 13, 28, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    min-width: 0;
+}
+
+.fo-meta-icon {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(56, 189, 248, 0.12);
+    color: #38BDF8;
+    font-size: 15px;
+}
+
+.fo-meta-label {
+    display: block;
+    color: #94A3B8;
+    font-size: 11px;
+    line-height: 1.2;
+    margin-bottom: 2px;
+}
+
+.fo-meta-value {
+    display: block;
+    color: #F8FAFC;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.fo-application-wrap {
+    margin-top: 18px;
+    width: 100%;
+}
+
+/* ==========================================================
+   RESPONSIVE - TABLET & MOBILE
+========================================================== */
+
+@media (max-width: 900px) {
+    .fo-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .fo-illustration {
+        max-width: 240px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .future-opportunities {
+        padding: 38px 0 28px;
+    }
+
+    .fo-card {
+        padding: 18px;
+    }
+
+    .fo-meta-grid {
+        grid-template-columns: 1fr;
+    }
+}
